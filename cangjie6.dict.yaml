@@ -16163,6 +16163,7 @@ encoder:
 渡	eite
 㵂	eitf
 𰝩	eitf
+㳤	eitf
 𪷲	eitg
 㳤	eiti
 𱨝	eitk
@@ -18149,7 +18150,6 @@ encoder:
 𣸃	etic
 𣸃	etid
 瀳	etif
-㳤	eitf
 𣸻	etih
 𣷸	etio
 𣿎	etir	1
@@ -32179,6 +32179,7 @@ encoder:
 㣛	hoor
 𬡀	hoorn
 𮕣	hoorn
+𬺭	hoorn
 筰	hoos	1
 𠃀	hoos
 𢓓	hoos
@@ -45820,6 +45821,7 @@ encoder:
 𭸱	khwlf
 玀	khwlg
 獨	khwli
+𬺪	khwli
 𤢟	khwll
 猡	khwln
 𭸰	khwlp
@@ -52710,6 +52712,7 @@ encoder:
 𫁮	mbyt
 𩰶	mbyvo
 㕋	mc
+𬺢	mc
 𣉩	mca	1
 𣅆	mca
 𭦚	mca
@@ -61651,6 +61654,7 @@ encoder:
 𢎗	n
 𢎜	n
 𣄽	na
+𬺨	na
 𫿔	nabok
 𰷐	nabuc
 𡕳	nabue
@@ -80598,6 +80602,7 @@ encoder:
 𠷼	rihf
 𠲌	rihi
 𫪭	rihi
+𬺬	rihio
 㖅	rihm	1
 𫪭	rihm
 𲖚	rihm
@@ -81148,6 +81153,7 @@ encoder:
 𫬍	rlyv
 彑	rm	2
 叿	rm	1
+𬺣	rm
 咟	rma
 𠷋	rmad
 嚈	rmak
@@ -91182,6 +91188,7 @@ encoder:
 𦬱	tht
 𦲢	thtd
 𦭊	thti
+𬺧	thu
 𮏚	thua
 𧄽	thuc
 𲼡	thud
@@ -98242,6 +98249,7 @@ encoder:
 𲞔	uyrb
 崞	uyrd
 𡷮	uyre
+𬺫	uyre
 𡹡	uyrf	1
 𡹞	uyrf
 𡿣	uyri
@@ -105811,6 +105819,7 @@ encoder:
 卜	y
 𣅀	ya
 𨑨	ya
+𬺩	ya
 𨗏	yaaa
 𳅃	yaaa
 𩐯	yaab
@@ -105873,6 +105882,7 @@ encoder:
 𩑈	yaitc
 𨙐	yaiv
 卓	yaj
+𬺥	yaj
 䪬	yajbd
 𳊰	yajcm
 𢻕	yaje
@@ -106400,6 +106410,7 @@ encoder:
 𮭣	ychym
 𮬭	ychz
 𨑪	yci
+𬺤	yci
 兖	ycihu
 衮	ycihv
 𪜣	yciop
@@ -110015,6 +110026,7 @@ encoder:
 𬩨	yrrr
 𮞬	yrrr
 𰴰	yrrr
+𬺦	yrrr
 譟	yrrrd
 𧮜	yrrre
 譂	yrrrj	2
