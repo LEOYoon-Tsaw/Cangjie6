@@ -17,7 +17,7 @@
 # 增加擴展I區字 雪齋 2023-10-01
 # 增加擴展J區字 雪齋、ChatGPT 6.3 Astra 2026-12-30
 
-# 本字表收中日韓越統一表意文字及其擴展A、B、C、D、E、F、G、H、I區另加相容表意文字區之12箇獨立字、相容表意文字擴充區28箇獨立字。
+# 本字表收中日韓越統一表意文字及其擴展A、B、C、D、E、F、G、H、I、J區另加相容表意文字區之12箇獨立字、相容表意文字擴充區28箇獨立字。
 # 取碼依宋體及明體。另：有亖個重複收錄字，本表錄之，但加「#」註。
 
 # License: GPL
@@ -181,11 +181,11 @@ encoder:
 𢢤	abjrp
 𣈎	abkd
 㬗	abkf
+𥀦	abkhe
 晕	abkq	1
 晖	abkq
 𣌰	abks
 𫦱	abks
-𥀦	abkue
 𬁨	ablo
 𭦈	abmc
 暖	abme	1
@@ -519,6 +519,7 @@ encoder:
 𣉹	ahod
 𬁊	ahod
 𲤢	ahoe
+𠭲	ahoe
 暀	ahog	1
 𣈧	ahog
 𰖿	ahog
@@ -731,6 +732,7 @@ encoder:
 𣊇	ajmc
 𮲠	ajmd
 𣇼	ajmf
+𰿠	ajmk
 暄	ajmm	1
 𭦤	ajmo
 晥	ajmu
@@ -1413,7 +1415,6 @@ encoder:
 開	anmjj
 闞	anmjk
 𨳨	anmk
-𰿠	anmk
 𮤩	anmkc
 𨴸	anmkh
 開	anmkj
@@ -1472,10 +1473,10 @@ encoder:
 𨳞	anng
 𨳛	annhe
 𨷊	annhk
+𰿚	anni
 𨴭	annib
 𲈩	annih
 𨴢	annin
-𰿚	annin
 𰿞	annin
 𨳥	annio
 𨳿	anniy
@@ -1901,7 +1902,6 @@ encoder:
 𣈶	apmm	1
 𪰨	apms
 𩒝	apmz
-𠭲	apoe
 𲥏	apom
 曷	apov		apo'v
 昆	app	2
@@ -1944,7 +1944,6 @@ encoder:
 𰖾	aqki
 𣉅	aqkk
 𣈖	aqkq
-𧋳	aqli
 𱢓	aqlu
 晴	aqmb
 𪰸	aqmf
@@ -2114,6 +2113,7 @@ encoder:
 𭦲	atkr
 𭧱	atla
 暪	atlb
+𣈰	atlb
 曂	atlc	1
 曣	atlf
 暎	atlk
@@ -2126,6 +2126,7 @@ encoder:
 𬁧	atmc
 曄	atmj	3
 曅	atmj	2
+𰿠	atmk
 𭥪	atmm
 𣋒	atnk
 𳈐	atnwa
@@ -2155,7 +2156,6 @@ encoder:
 𣋻	atwi
 𣋏	atwv
 𲤲	atxc
-𣈰	atyb
 𭧩	atyj
 𬴙	atyrb
 𣇷	atys
@@ -2858,7 +2858,7 @@ encoder:
 𠹬	bbmmu
 𩒄	bbmmz
 𩨑	bbmn
-𬅡	bbmnl
+𬅡	bbmno
 䯊	bbmnr
 𭩑	bbmp
 胴	bbmr	1	bb'mr
@@ -2873,8 +2873,8 @@ encoder:
 旤	bbmvu
 𩪊	bbmwf
 𩪪	bbmwf
-𱅳	bbmwp
 𩩤	bbmxm
+𱅳	bbmxp
 𩪰	bbmzb
 𩪥	bbmzi
 𩪥	bbmzl
@@ -3192,6 +3192,7 @@ encoder:
 賉	bchbt
 𧷂	bchdf
 販	bche
+𭐯	bche
 賂	bcher
 𮚤	bchfw
 𬥘	bchgr
@@ -3288,6 +3289,7 @@ encoder:
 𲂸	bcjic
 𰷊	bcjid
 賳	bcjir
+𧷲	bcjiu
 𧸄	bcjiv
 𧸰	bcjjm
 𧸴	bcjkf
@@ -3312,7 +3314,6 @@ encoder:
 𲂪	bcjz
 賄	bckb	1
 𬥨	bckbe
-𭐯	bcke
 𤣘	bckha
 𧶰	bckib
 𧶭	bckjt
@@ -3480,6 +3481,7 @@ encoder:
 腳	bcrl
 𠜛	bcrln
 𱌆	bcrlu
+𮚓	bcrme
 𧶔	bcrmg
 𧵐	bcrno
 𭉦	bcrp
@@ -3490,6 +3492,7 @@ encoder:
 𧸚	bcrxr
 𮙱	bcs
 䞁	bcsav
+𮚓	bcse
 朌	bcsh	2
 肦	bcsh	1
 𧸻	bcshe
@@ -3524,12 +3527,12 @@ encoder:
 贜	bctis
 䝸	bctje
 𳂣	bctla
+𮚛	bctlg
 𧹀	bctlx
 𧵊	bctm
 賆	bctt
 𧶥	bcttt
 𧶩	bcttt
-𮚛	bctvg
 贎	bctwb
 賺	bctxc
 𰷖	bctxf
@@ -3670,6 +3673,7 @@ encoder:
 𦝛	bdmq
 𲰞	bdmun
 𩓰	bdmz
+䣋	bdnl
 𲺺	bdnm
 膝	bdoe
 𲜄	bdojk
@@ -3696,6 +3700,7 @@ encoder:
 腖	bdw
 𮌥	bdwf
 𭫫	bdwks
+𪺘	bdybc
 𣁝	bdykh
 𧇧	bdypb
 𭓜	bdytg
@@ -3877,7 +3882,6 @@ encoder:
 騰	bfsf
 𤎡	bfshx
 腾	bfsm
-𱄴	bfsqf
 𲹚	bfss
 腃	bfsu	1
 𣍹	bft
@@ -4509,7 +4513,7 @@ encoder:
 𠝾	bkuln
 𰭖	bkvff
 𦌴	bkvfg
-𰭓	bkvfu
+𰭓	bkvfp
 𦍃	bkvfv
 𦋮	bkwp
 𦊣	bkwu
@@ -4579,7 +4583,7 @@ encoder:
 𫆝	blsh
 腓	blsy
 𦡧	bltd
-𦢂	bltk
+𦢂	blto
 𦉭	blu
 朓	bluo	1
 脁	bluo
@@ -4697,6 +4701,7 @@ encoder:
 𰮇	bmku
 𬁺	bml
 𭁟	bml
+𣍠	bml
 脼	bmlb	1
 𣍷	bmlb
 𣍾	bmlb
@@ -4705,7 +4710,6 @@ encoder:
 刞	bmln	1
 𤔇	bmln
 𮍇	bmlp
-𣍠	bmlv
 冄	bmm	2
 冃	bmm	1	b'mm
 𠀇	bmm
@@ -4778,6 +4782,7 @@ encoder:
 豚	bmso	1
 𪺏	bmso
 㥯	bmsp
+𱄴	bmsqf
 𦐎	bmss
 𭨩	bmt
 𦠑	bmto	1
@@ -4940,11 +4945,12 @@ encoder:
 㬹	bnsd
 𡱸	bnso
 𲜽	bnso
-𰯘	bnw
 𦢞	bnwa
 𰯐	bnwa
+𰯘	bnwe
 䐳	bnwf
 𠖜	bnwg
+𰯘	bnwk
 𭩄	bnwp
 𪚲	bnwu
 䐄	bnx
@@ -5040,7 +5046,6 @@ encoder:
 𦊰	boib
 赙	boibi
 赃	boig
-𰷭	boihs
 贼	boij	1
 贱	boij
 赇	boije
@@ -5050,6 +5055,7 @@ encoder:
 𧹑	boiks
 䑎	boim
 𰭏	boim
+𰷭	boims
 𫆛	boip
 贱	boiq
 贻	boir
@@ -5085,8 +5091,8 @@ encoder:
 𬥻	bombk
 㒷	bomc	1
 𦛼	bomc
+𪱡	bomd
 𰮧	bomdr
-𪱡	bomf
 𲥛	bomg
 脍	bomi
 𮲪	bomj
@@ -5408,6 +5414,7 @@ encoder:
 腞	brmo	2
 𦚊	brms
 𤭁	brmun
+𭁰	brnin
 𮟱	brnl
 𩟨	broav
 脶	brob
@@ -6174,6 +6181,7 @@ encoder:
 𱬾	budi
 𭿴	budii
 眜	budj
+𬑫	budjj
 䀗	budk
 䀳	budl
 𥈙	budln
@@ -6475,7 +6483,6 @@ encoder:
 𪾡	buiku
 𥉽	buile
 𭿂	buili
-𰥛	buill
 𭾿	builo
 瞊	builr
 𪾪	buimo
@@ -6500,6 +6507,7 @@ encoder:
 𧡉	buiti
 眓	buiu
 𥆙	buiuh
+𰥛	buiul
 𥌬	buiwg
 𥋦	buixp	1
 𥉶	buixp
@@ -6532,7 +6540,6 @@ encoder:
 眛	bujd
 𳁕	bujd
 𩴈	bujdi
-𬑫	bujdj
 𥍄	bujdu
 𩔠	bujdz
 𥄏	buje
@@ -6542,7 +6549,6 @@ encoder:
 𱳗	bujhw
 𭾷	bujio
 睵	bujir
-𧷲	bujiu
 𥍑	bujjb
 䁪	bujjl
 𥊡	bujjo
@@ -6777,7 +6783,6 @@ encoder:
 𥌎	bumzb
 矐	bumzg	1
 𥋞	bumzi
-矐	bumzl	2
 𥋞	bumzl	1
 𥌼	bumzr
 𲲬	bumzs
@@ -7644,6 +7649,7 @@ encoder:
 𦟂	byfd
 𦜟	byfr
 𦠢	byfu
+𪱭	byfv
 𦙴	byg
 𠖣	bygf
 𦡯	bygq
@@ -7747,6 +7753,7 @@ encoder:
 𮌠	bysm
 𣎓	byso
 𲥬	bysq
+𱄴	bysqf
 𮌠	bysy
 䏠	byt	1
 𠖃	byt
@@ -7762,7 +7769,6 @@ encoder:
 𦞸	bytt
 𪱨	bytu	1
 𦞮	bytu
-𪱭	bytv
 𮌟	bytv
 𡵕	byu
 𪱩	byub
@@ -7854,7 +7860,7 @@ encoder:
 䎖	cass
 𢍋	cat
 鑤	cate
-𨯮	catq
+𨯮	catj
 鈀	cau
 銀	cav	1
 𨧉	cav
@@ -7924,6 +7930,7 @@ encoder:
 𫒏	cbt	1
 𮡱	cbtt
 鋼	cbtu		cb'tu
+龬	cbtv
 鉬	cbu	1
 鋇	cbuc
 钁	cbue	1
@@ -7941,7 +7948,6 @@ encoder:
 𬬝	cbwk
 䤾	cbx
 𳅰	cby
-龬	cbyv
 釟	cc	3
 釡	cc	2
 鍂	cc
@@ -8014,7 +8020,6 @@ encoder:
 鈌	cdk
 鋉	cdl
 𨫾	cdlk
-𫶨	cdlll
 鏉	cdlo
 鍏	cdmq	1
 𮣠	cdoc
@@ -8148,7 +8153,6 @@ encoder:
 𨧶	cgik
 𳆸	cgir
 𨦲	cgis
-𨪠	cgis
 鎑	cgit
 﨨	cgl
 𫒨	cgll
@@ -8639,6 +8643,7 @@ encoder:
 𮢾	cjim
 𨭓	cjir
 𮢜	cjir
+𨪠	cjis
 鐡	cjit
 𮣉	cjjc
 𳇐	cjji
@@ -9003,7 +9008,6 @@ encoder:
 𨥮	cmmf
 𨥕	cmmi
 𬫖	cmmm
-𬫷	cmmr
 釫	cmms	1
 𨥿	cmms
 鈨	cmmu
@@ -9079,6 +9083,7 @@ encoder:
 鎒	cmvi
 鋞	cmvm
 𩒭	cmvmz
+𬫷	cmvr
 䥔	cmwd	1
 𨫊	cmwd
 鏢	cmwf	2
@@ -9278,7 +9283,6 @@ encoder:
 𨮀	cogr
 鐫	cogs
 𳅿	coha
-𪦣	cohb
 銋	cohg
 鉁	cohh
 𬫊	cohj
@@ -9403,7 +9407,6 @@ encoder:
 𥄘	cpbu
 釶	cpd
 𲠸	cpeee
-𮸇	cpemn
 𨨠	cpfd
 𨨤	cpgi
 鉍	cph
@@ -10558,6 +10561,7 @@ encoder:
 𧵩	dbbc
 𪳗	dbbe	1
 𣜬	dbbe
+𬢍	dbbhu
 𩏍	dbbla
 栅	dbbm
 𣑭	dbbm
@@ -11072,7 +11076,6 @@ encoder:
 𪌎	ded	1
 𣑔	ded
 𣒑	ded
-𣠬	dedce
 䴭	dedh	1
 𤿋	dedh
 麬	dedhe	2
@@ -11084,6 +11087,7 @@ encoder:
 𪌶	dedl
 𥀊	dedmq
 𲎐	dedoe
+𣠬	dedoe
 𪎂	dedoo	1
 麳	dedoo
 𥀳	dedtk
@@ -11467,7 +11471,6 @@ encoder:
 𫎉	dfmso
 桄	dfmu
 𫜴	dforb
-𭫮	dfpd
 柈	dfq
 𨇌	dfryo
 档	dfs	1
@@ -12382,7 +12385,6 @@ encoder:
 𣙹	dlapp
 𣏑	dlb
 𱣈	dlbe
-𬢍	dlbhu
 柍	dlbk
 𭬡	dlbk
 𪲯	dlbq
@@ -13068,7 +13070,6 @@ encoder:
 𬛕	doisb
 杵	doj
 𣔤	dojk
-𫣙	dojlk
 𭬁	dojp
 枚	dok	1
 𲥶	dok
@@ -13113,7 +13114,6 @@ encoder:
 𣏙	domn
 検	domo
 𣒍	domr
-𪲼	domr
 𬃉	domr
 𬛕	domsb
 𬃆	domu
@@ -13221,6 +13221,7 @@ encoder:
 𧫷	doymr
 𣛏	doyn
 𱤆	doyr
+𪲼	doyr
 𬂬	doys
 杺	dp	2
 朼	dp	1
@@ -13832,6 +13833,7 @@ encoder:
 檨	dtgo
 𣗹	dtgp
 橏	dtgr
+𣜆	dtgr
 㰕	dtgs	1
 𣡒	dtgs
 㯼	dtgt	1
@@ -13877,6 +13879,7 @@ encoder:
 𭫐	dtjb
 𰘀	dtjb
 𣛂	dtjf
+𫣙	dtjlk
 𣜯	dtjm
 楛	dtjr	1
 㯴	dtjr
@@ -13903,6 +13906,7 @@ encoder:
 楧	dtlk
 𭬼	dtlk
 槿	dtlm
+𰄯	dtln
 𲦤	dtlo
 𣞎	dtlt
 𬄱	dtlt
@@ -13972,6 +13976,7 @@ encoder:
 𣝡	dtov
 欍	dtox
 𣔀	dtp
+𢣡	dtp
 槆	dtpa
 𣚭	dtpd
 𣜿	dtpd
@@ -14954,7 +14959,7 @@ encoder:
 𭱭	ebui
 𣵼	ebuj
 湨	ebuk	1
-𣺐	ebuk
+𣺐	ebuo
 𣽋	ebur
 㴐	ebus	1
 𣻫	ebus
@@ -14984,7 +14989,6 @@ encoder:
 浵	ebyh
 𣂎	ebyj
 泻	ebym	2
-𰝳	ebyp
 𭱗	ebyt
 淦	ec	2
 汃	ec	1
@@ -15103,7 +15107,6 @@ encoder:
 波	edhe	1
 涁	edhh	1
 淅	edhl
-𦈳	edhqu	1
 𣯸	edhqu
 𪆎	edhz	1
 𪁁	edhz
@@ -15157,6 +15160,7 @@ encoder:
 𱪈	edoa
 𣸯	edod
 漆	edoe
+𦈳	edoju	1
 𱦲	edok
 𪜚	edon
 淶	edoo	1
@@ -15792,6 +15796,7 @@ encoder:
 𭰆	ehnm
 洬	ehnn	2	ehn'n
 𣶘	ehnn
+𬉏	ehno
 𪷘	ehnq
 𱥹	ehnq
 沿	ehnr
@@ -15909,7 +15914,6 @@ encoder:
 𣾄	ehuo	2
 𣽍	ehuo	1
 𣲖	ehuo
-𬉏	ehuo
 汦	ehup	2
 㴧	ehup	1
 𬈞	ehup
@@ -16099,6 +16103,7 @@ encoder:
 𪵷	eimm
 𣳩	eimo
 㵴	eims
+𩑐	eimz
 𪶹	eing
 𨙳	einl
 𱧫	einm
@@ -16258,6 +16263,7 @@ encoder:
 𣷵	ejdl
 𪶚	ejdp
 渤	ejds
+𣺇	ejdt
 汥	eje	5
 𣲰	eje
 𣷅	ejer
@@ -16421,6 +16427,7 @@ encoder:
 瀉	ejxf
 漃	ejye
 滓	ejyl
+𰝳	ejyp
 泍	ejz
 𭰉	ejz
 汏	ek	2
@@ -16497,7 +16504,6 @@ encoder:
 𣷿	ekmb
 𣳹	ekmd
 㴎	ekmf
-𣴰	ekmj
 𠭑	ekmr	1
 渏	ekmr
 洿	ekms
@@ -16516,10 +16522,12 @@ encoder:
 𣼊	ekoe
 浹	ekoo
 𭲛	ekou
+𣴰	ekq
 㵔	ekqa
 渐	ekql
 𱦈	ekqn
-𮳗	ekqo
+𮳗	ekqn
+𮳗	ekqv
 㳓	ekr	1
 𠳛	ekr
 㵑	ekrc
@@ -16746,7 +16754,6 @@ encoder:
 𣵨	embm
 𬇛	embm
 𬈦	embn
-𰛽	embo
 𲩌	embo
 灑	embp	1
 𠮔	embp
@@ -16907,6 +16914,7 @@ encoder:
 𣹖	emnm
 洌	emnn
 𭰌	emnn
+𰛽	emno
 𰛠	emnp
 河	emnr	1
 㴿	emnz
@@ -16959,6 +16967,7 @@ encoder:
 𲹕	emss
 𰝝	emst
 滬	emsu
+𬇸	emsz
 汧	emt
 濿	emtb
 𲩸	emtd
@@ -17232,7 +17241,6 @@ encoder:
 㴔	ensp
 𱪃	ensr
 漲	ensv
-𬇸	ensz
 𤀧	enuu
 𱨗	enuw
 𱨗	envw
@@ -17609,7 +17617,6 @@ encoder:
 𣾗	eqfs
 𱩇	eqfs
 堻	eqg
-𰝙	eqhb
 潔	eqhf
 𪶜	eqhh
 𣸲	eqhk
@@ -17650,7 +17657,6 @@ encoder:
 𰜱	eqla
 𰛫	eqll
 𣻂	eqlr
-𰝪	eqlrb
 清	eqmb	2
 淸	eqmb	1
 𣼌	eqmb
@@ -17683,6 +17689,7 @@ encoder:
 㳣	eqp
 𣹡	eqpa
 𭱹	eqpr
+𰝪	eqrvb
 𣲗	eqs
 滶	eqsk
 𭰬	eqsp
@@ -18135,6 +18142,7 @@ encoder:
 𤁬	ethp
 𣺛	ethq
 𲩛	ethq
+𭱂	ethq
 𱧤	etht
 渞	ethu
 𬈩	etib
@@ -18258,7 +18266,6 @@ encoder:
 𬉔	etqd
 𣻌	etqe
 𣺸	etqf
-𭱂	etqh
 溬	etqi
 溠	etqm
 𱦰	etqo
@@ -18364,7 +18371,6 @@ encoder:
 鎏	euc	3
 鍌	euc	2
 𨧁	euc
-𮷳	euc
 𱩗	euce
 𣳒	eue
 𲫁	euemj
@@ -19168,12 +19174,12 @@ encoder:
 爛	fanw
 爓	fanx	1
 𤓁	fanx
+𮳴	faoj
 𤒫	faos	1
 𤑼	faos
 𤈑	fap
 𲠙	fap
 焬	faph
-𮳴	fapj
 焜	fapp	1
 𫴾	fapp
 㷎	fapv
@@ -19619,6 +19625,7 @@ encoder:
 𥹿	fdfg
 粆	fdfh
 𱹆	fdfhg
+𥻕	fdfjd
 𰪷	fdfk
 𮇺	fdfla
 纇	fdfmz	1
@@ -19632,7 +19639,6 @@ encoder:
 𥹩	fdgdi
 𱹞	fdggu
 𥹓	fdgi
-𥻕	fdgjd
 䊭	fdgni
 𲷛	fdgow
 𥺃	fdgp
@@ -20047,6 +20053,7 @@ encoder:
 𭟡	fdp
 𮇖	fdpa
 𫂴	fdpd
+𭫮	fdpd
 粷	fdpfd
 𥹅	fdph
 粅	fdphh
@@ -20256,7 +20263,6 @@ encoder:
 𰙕	fdvno
 数	fdvok
 𥽎	fdvtc
-煉	fdw	4
 畨	fdw	3
 𫂺	fdw
 𰣘	fdw
@@ -20566,10 +20572,10 @@ encoder:
 𱫄	ffmc
 𰞵	ffme
 𤒳	ffmfw
-𰞪	ffmhs
 𦧡	ffmjr
 𥚡	ffmmf
 𤌜	ffmow
+𰞪	ffms
 𤈛	ffmu
 𤮶	ffmun
 顃	ffmz	1
@@ -20796,7 +20802,6 @@ encoder:
 𬊄	fhnb
 𪸨	fhnd
 炈	fhne	1
-𮳠	fhne
 𮳡	fhne
 𫞟	fhnf	1
 𩵮	fhnf
@@ -20805,6 +20810,7 @@ encoder:
 𩖟	fhni	1
 𤆘	fhni
 𭴄	fhni
+𮳠	fhnk
 𨙹	fhnl
 𣢒	fhno
 鼡	fhnq
@@ -20823,6 +20829,7 @@ encoder:
 𰟕	fhoo
 𲬴	fhoo
 𤍡	fhop
+𤈯	fhop
 𲫵	fhoq
 𤏧	fhor
 𤈰	fhos
@@ -21184,13 +21191,11 @@ encoder:
 𱪢	fks
 熁	fksb	1
 燲	fksc	1
-𫝓	fksc
 𠟈	fksh
 𦗥	fksj
 𤇎	fksk
 𠡶	fksks
 𬱋	fksmz
-𫝓	fkso
 𩦉	fksqf
 㶸	fkss
 弊	fkt	1
@@ -21568,8 +21573,6 @@ encoder:
 烩	fomi
 𬋃	fomk
 𪸕	fomn
-𧾇	fomwi
-𧾇	fomwl
 𪸏	fon
 𧼧	fonai
 熂	fond	1
@@ -21646,6 +21649,7 @@ encoder:
 𲫔	fpt
 煠	fptd
 炖	fpu	1
+𬋗	fpub
 𪺃	fpug
 𤈤	fpuk
 𬋚	fpup
@@ -22024,8 +22028,8 @@ encoder:
 爟	ftrg	1
 𩁫	ftrg
 𲬗	ftrk
+𤏱	ftse
 𤒽	ftsg
-𤏱	ftsje
 𰞍	ftsl
 𤓆	ftst
 𤉻	ftt
@@ -22108,7 +22112,6 @@ encoder:
 𠓇	fuiib
 𰃐	fuikh
 𠒬	fuirm
-𬋗	fuitb
 兤	fuitc	1
 𠓌	fuitc
 𰃐	fuiuh
@@ -22661,7 +22664,7 @@ encoder:
 壱	gbp	1
 𡏠	gbpu
 𡊤	gbq
-𫮀	gbqg
+𫮀	gbqr
 坰	gbr		gb'r
 𣓷	gbrd
 𭮰	gbre
@@ -22908,7 +22911,6 @@ encoder:
 𭷮	gehq
 𣰺	gehqu
 𭯛	gehqu
-𪔓	gehsr
 𣫘	gehvl
 鼙	gehwj	1
 𥀷	gehwj
@@ -22982,8 +22984,10 @@ encoder:
 𢐙	gen
 𧤴	genbg
 𪔝	genbg
+𧤂	genbg
 𧤴	genbq
 𪔝	genbq
+𧤂	genbq
 𣫉	genh
 𪔜	genib
 𪤽	genin
@@ -22992,7 +22996,6 @@ encoder:
 𫶲	genom
 𣫤	genot	1
 鼟	genot
-𧤂	genqg
 𩟚	geoav
 𮩑	geoav
 塉	geob
@@ -23040,6 +23043,7 @@ encoder:
 𪔤	gervb
 𨆊	geryo
 㲈	geshr
+𪔓	geshr
 聲	gesj	1
 𦗺	gesj
 𮋻	gesj
@@ -23431,7 +23435,7 @@ encoder:
 𲎤	ghxuo
 𭏣	ghyb
 𭏜	ghye
-𫯇	ghygl
+𫯇	ghygq
 𭎿	ghyh
 𲘻	ghym
 𡏚	ghyn
@@ -23700,6 +23704,7 @@ encoder:
 𲚭	gixif
 塶	gixp
 𲎤	gixuo
+𱌟	gixuo
 𡓔	giyd
 𠬇	giyf
 褺	giyhv	2
@@ -24153,6 +24158,7 @@ encoder:
 𭎪	gmtt
 𱖈	gmu
 𡏘	gmue
+𡎕	gmue
 𤬪	gmun
 𡏀	gmvg
 𡉪	gmvh
@@ -24292,6 +24298,7 @@ encoder:
 𲙡	gnrm
 埩	gnsd
 𱗔	gnsp
+𰋍	gnsrg
 㙣	gnsv
 𡓂	gntl
 𡒘	gnug
@@ -24312,9 +24319,9 @@ encoder:
 㙏	goae
 𧻼	goag
 塲	goah
-𬦏	goaha
 𫎻	goahm
 𧽉	goajv
+𬦏	goala
 䞡	goam
 𭎤	goam
 𧼮	goamh
@@ -24669,7 +24676,9 @@ encoder:
 𰊮	gomw
 𧽤	gomwf
 𧽆	gomwg
+𧾇	gomwi
 𧽼	gomwj
+𧾇	gomwl
 𧼸	gomws
 𫎾	gomwu
 𧽞	gomxf
@@ -24691,7 +24700,6 @@ encoder:
 𧻞	gonhd
 𳂷	gonhe
 𬦅	gonhh
-𬦍	gonho
 坽	goni
 𧻹	gonib
 趍	gonin
@@ -24702,8 +24710,9 @@ encoder:
 𧼢	gonme
 𧼵	gonmk
 𧻜	gonmu
-𧺐	gonnh
 𧺖	gonnm
+𧺐	gonnm
+𬦍	gonno
 赼	gono	1
 𧺓	gono
 𧾊	gonot
@@ -24797,6 +24806,7 @@ encoder:
 𧼪	goqhk
 𧻸	goqhl
 𧽁	goqht
+𧻘	goqjh
 𧽕	goqkd
 䟄	goqmc
 𲃏	goqmo
@@ -25307,6 +25317,7 @@ encoder:
 䂲	gsmr
 𡔝	gsmr
 𧯧	gsmrt
+𰊰	gsmrt
 壏	gsmt
 㙊	gsmv
 㘮	gso
@@ -25375,7 +25386,6 @@ encoder:
 𧯾	gtdw
 𣞙	gteed
 𧒕	gteii
-𫮾	gtga
 𡏞	gtgb
 㙿	gtgh
 𡒹	gtgi
@@ -25466,6 +25476,7 @@ encoder:
 㦤	gtnop
 𲂞	gtnor
 𲂟	gtnor
+𫮾	gtoa
 𡍝	gtob
 𡔃	gtog
 𡏆	gtol
@@ -25572,13 +25583,13 @@ encoder:
 𰳤	guliy
 𲃐	gulwp
 㙐	gumb
-𡎕	gume
 𡎅	gumf
 𭏡	gumg
 堓	gumj
 𫮿	gumk
 𲙵	gumk
 塏	gumt
+𡎕	gune
 𡗉	gunin
 𡐇	guob
 墔	guog
@@ -25586,7 +25597,6 @@ encoder:
 𫭻	gup
 𰉨	guq
 𠚓	gure
-𰋍	gusrg
 翹	guss
 垲	gusu
 𢍇	gut	1
@@ -25798,7 +25808,6 @@ encoder:
 𡒾	gymi
 𡐌	gymo
 𫭷	gymr
-𰊰	gymrt
 垰	gymy
 𫮢	gynb
 走	gyo
@@ -25987,7 +25996,7 @@ encoder:
 白	ha
 𱷳	ha
 𬕑	haa
-𮵸	haa
+𮵸	haaa
 𮩭	haabs
 馧	haabt
 𥷍	haac
@@ -26179,7 +26188,6 @@ encoder:
 𤽑	haje
 馪	hajfc
 鷎	hajhz
-𥳎	haji
 𩡦	hajld
 𩡥	hajlf
 𫘄	hajmc
@@ -26298,7 +26306,6 @@ encoder:
 𰪝	hanc
 䉮	hang
 𰤓	hanhh
-𥳎	hani
 𥸍	hanj
 簢	hank
 𨚮	hanl
@@ -26389,6 +26396,7 @@ encoder:
 𲲁	harsn
 𭽊	haru
 𤽱	haryo
+𰤒	has
 𥳣	hase	1
 𤽺	hase
 𣉈	hashr
@@ -26454,7 +26462,6 @@ encoder:
 𩡎	hauv
 𡝪	hav
 𮅐	hav
-𰤒	hav
 皪	havid
 𫂉	havl
 𤽸	havmg
@@ -26504,7 +26511,6 @@ encoder:
 𳋼	hayr
 皜	hayrb
 𤾟	hayrj
-𮧺	hayta
 𥸒	hayv
 𰤗	hayvo
 𢾓	hayye
@@ -26740,7 +26746,6 @@ encoder:
 䵵	hbuf
 𥵺	hbuf
 𬖇	hbug
-𰪚	hbug
 篎	hbuh
 𲶇	hbuh
 篡	hbui	1
@@ -26748,6 +26753,7 @@ encoder:
 𨏉	hbuj
 𮅕	hbuk
 𰄩	hbuln
+𰪚	hbum
 䫁	hbumz
 郋	hbunl
 算	hbut	1
@@ -26790,7 +26796,6 @@ encoder:
 𦩏	hbyog
 𪛔	hbypn
 𪛔	hbypu
-盘	hbyt
 𩐢	hbyta
 𦨗	hbyye
 乊	hc	1
@@ -26852,7 +26857,6 @@ encoder:
 香	hda
 䅛	hdaa	1
 𫀹	hdab	2
-𪴞	hdab	1
 𩡜	hdab
 𥣐	hdabj
 𮃜	hdafu
@@ -27073,6 +27077,7 @@ encoder:
 𥣮	hdhal
 𲵇	hdhbr
 龝	hdhbs
+䆋	hdhbs
 秾	hdhbv
 𥢄	hdhce
 𥠐	hdhcj
@@ -27544,7 +27549,6 @@ encoder:
 𥡌	hdnau
 𱶅	hdnau
 𮅸	hdnb
-䆋	hdnba
 𥡽	hdnbe
 𥡿	hdnbj
 𥠅	hdnbk
@@ -27603,6 +27607,7 @@ encoder:
 𥤚	hdnxf	1
 𥣟	hdnxf
 龝	hdnxu
+䆋	hdnxu
 稰	hdnyb
 𥝱	hdnz
 𥠊	hdnzd
@@ -28232,6 +28237,7 @@ encoder:
 𩺓	henwf
 𳑊	henwf
 处	heo
+𩜔	heoav
 𥴽	heod
 𥲱	heog
 𱘣	heoni
@@ -28396,7 +28402,6 @@ encoder:
 𫂏	hfdk
 𥱞	hfdn	1
 乯	hfdn
-䣋	hfdnl
 𨤜	hfdo	1
 𨁢	hfdo
 𨅴	hfdo
@@ -28407,6 +28412,7 @@ encoder:
 𠳅	hfdr
 𠢏	hfds
 𲶖	hfds
+𠀭	hfds
 𨤝	hfdt	1
 𢍏	hfdt
 𧰌	hfdt
@@ -28546,7 +28552,6 @@ encoder:
 𭮵	hghne
 𬐑	hghnz
 𲟻	hghp
-𨉃	hghsh
 先	hghu	1
 𣭟	hghu
 𬸛	hghym
@@ -28724,6 +28729,7 @@ encoder:
 𨉺	hhcsc
 躮	hhcsh
 𲄥	hhcso
+𰹀	hhcwj
 㪠	hhcye
 棃	hhd	1
 𣐗	hhd
@@ -29453,7 +29459,6 @@ encoder:
 𩲭	hiipj
 𩲭	hiipk
 𩲥	hiir
-𰟽	hiir
 魊	hiirm
 𩴄	hiisb
 𩴡	hiisg
@@ -29811,7 +29816,6 @@ encoder:
 𱀁	hjhj
 𫧢	hjhjj
 段	hjhne
-𦪂	hjhoo
 𥭌	hjhp
 𥭲	hjhq
 𣂋	hjhqr
@@ -30150,7 +30154,6 @@ encoder:
 㣲	hkmr
 𮀯	hkmr
 𭽁	hkmrt
-𰶚	hkmrt
 𨝟	hkmru
 𭄐	hkmsh
 𢕄	hkmv
@@ -30610,6 +30613,7 @@ encoder:
 築	hmkd	1
 𥱄	hmki
 𮇀	hmki
+𥳎	hmki
 筓	hmkj
 𲰬	hmkld
 𭺳	hmkni
@@ -30674,6 +30678,7 @@ encoder:
 𥰺	hmne
 𲰧	hmnh
 䉔	hmni
+𥳎	hmni
 𱸐	hmnj
 筑	hmnk
 筇	hmnl
@@ -30921,6 +30926,7 @@ encoder:
 𤉉	hnf
 𭶓	hnf
 𰞘	hnf
+𤆒	hnf
 颵	hnfb
 𩙆	hnfbd
 𩗵	hnfbr
@@ -31076,7 +31082,6 @@ encoder:
 𥴊	hnjk
 𥟹	hnjlk
 𩗳	hnjlo
-𩖜	hnjn	1
 𮨯	hnjnu
 𥴋	hnjo
 𩘰	hnjoa
@@ -31096,7 +31101,6 @@ encoder:
 𩖢	hnki
 𩗷	hnklu
 𩗷	hnklv
-𩖜	hnkn	2
 𠘪	hnkn	1
 𩘖	hnknn
 䬊	hnkoo
@@ -31208,6 +31212,8 @@ encoder:
 𩖡	hnni	1
 𡖆	hnni
 𩗈	hnnin
+𩖜	hnnj	1
+𩖜	hnnk	2
 䢳	hnnl
 𩙇	hnnlb
 𱃂	hnnls
@@ -31555,7 +31561,6 @@ encoder:
 籲	hobz
 𰢞	hoc
 𢔍	hoccb
-𤓼	hochs
 彸	hoci	1
 㣞	hociu
 𢔿	hocj
@@ -31570,6 +31575,7 @@ encoder:
 𢓾	hocor
 𧗺	hocpn
 𢔱	hocrl
+𤓼	hocsh
 𫹎	hod
 𢓣	hodb
 𤬙	hodbb
@@ -31684,6 +31690,7 @@ encoder:
 徒	hogyo
 𮅓	hoha
 𰐭	hoha
+𮴻	hoha
 徨	hohag
 𳀛	hohan
 𢕨	hohas
@@ -31777,7 +31784,6 @@ encoder:
 𢔾	hohse
 徼	hohsk
 𱝲	hohsk
-𮴻	hohu
 𰐲	hohua
 彽	hohui	2
 𢓋	hohul
@@ -31837,6 +31843,7 @@ encoder:
 𢓀	hoip
 𢖐	hoipf
 𤫳	hoir
+𰟽	hoir
 𢕂	hoirg
 𫹢	hoirk
 𲬼	hoirm
@@ -32048,6 +32055,7 @@ encoder:
 𫹢	homrk
 𢔴	homrl
 衙	homrn
+𰶚	homrt
 𤔜	homrw	1
 𢔲	homrw
 𭛷	homrw
@@ -32227,7 +32235,6 @@ encoder:
 𭛸	hoqhk
 𢔪	hoqia
 𤫬	hoqj
-𧻘	hoqjh
 𢔓	hoqkq
 𭛯	hoqmb
 㣱	hoqmc
@@ -32637,7 +32644,7 @@ encoder:
 篘	hpuu
 籪	hpvl
 𥬿	hpym
-𫺱	hpynd
+𫺱	hpynn
 牛	hq	4
 𥬄	hq	2
 龵	hq	1
@@ -32666,7 +32673,6 @@ encoder:
 𤜌	hqaud
 𮆉	hqav
 𤛔	hqawe
-𫽺	hqawe
 乕	hqb	1
 𦙚	hqb
 𤚱	hqbbb
@@ -32954,7 +32960,6 @@ encoder:
 生	hqm
 箐	hqmb	1
 𤯝	hqmb
-𤯞	hqmb
 𤛾	hqmbe
 簀	hqmc
 牺	hqmcw
@@ -33016,6 +33021,7 @@ encoder:
 𤜏	hqmxb
 㹛	hqmxe
 𤯟	hqmy
+𤯞	hqmy
 𪯉	hqmye
 𤜎	hqmyp
 𩑩	hqmz
@@ -33041,7 +33047,6 @@ encoder:
 𤛩	hqnlb
 𤚆	hqnle
 𢵩	hqnlo
-𮳺	hqnm
 𤛴	hqnmr
 𤙙	hqnmu
 𤙗	hqnn
@@ -33186,6 +33191,7 @@ encoder:
 㸾	hqskp
 𤛰	hqskq
 𱭪	hqslb
+𮳺	hqsm
 𤛧	hqsmi
 𤙌	hqsp
 𭷫	hqspr
@@ -33223,7 +33229,6 @@ encoder:
 𥲵	hqtm
 犕	hqtmb
 𤛥	hqtmc
-𤙢	hqtmd
 𤙢	hqtmj
 𤛫	hqtmq
 𤛟	hqtpb
@@ -33603,9 +33608,9 @@ encoder:
 峊	hru	1
 𢀴	hru
 簨	hruc
-𨻪	hruce
 笢	hrup
 𥱚	hrut
+𨻪	hruye
 舏	hrv	1
 𱷵	hrv
 𥮪	hrvb
@@ -33647,6 +33652,7 @@ encoder:
 𨼽	hrypo
 𬜅	hryr
 𬜌	hrysd
+𮧺	hryta
 𫡞	hryts
 𫬎	hryub
 𮃵	hryub
@@ -33678,7 +33684,6 @@ encoder:
 𲓚	hsc
 𥶰	hsca
 𥴫	hsce
-𪃓	hschz
 𢨱	hsci
 𢨰	hsck
 㦿	hsd	1
@@ -34270,7 +34275,7 @@ encoder:
 𲨅	huc
 䈦	huce
 𦤉	huci
-𰦈	hucjj
+𰦈	hucj
 𲓏	hucks
 劗	hucln
 𣮩	hucmw
@@ -34819,6 +34824,7 @@ encoder:
 諬	huymr	1
 𰚝	huymr
 𰚡	huyoj
+𦤖	huyoj
 毡	huyr
 𣯖	huyrb
 𣮘	huyrf
@@ -34948,11 +34954,12 @@ encoder:
 𠛓	hvsln
 𱑚	hvsln
 𠷞	hvslr
-𬪁	hvslr
 𲀗	hvslt
+𬪁	hvslu
 𫚵	hvslz
 𮬺	hvslz
 乌	hvsm
+𰿍	hvsmv
 𠑼	hvsu
 𥴘	hvtd
 𥲀	hvvd
@@ -35173,6 +35180,7 @@ encoder:
 𧾭	hxhxx	1
 𣦴	hxhxx
 𥷎	hxhz
+𧻂	hxiu
 𥷔	hxjc	1
 𥦶	hxjc
 𢻗	hxje
@@ -35260,6 +35268,7 @@ encoder:
 𥭩	hybr
 篣	hybs
 𥳪	hybt
+盘	hybt
 𦨧	hybu
 𰪎	hybu
 𱸡	hybu
@@ -35386,6 +35395,7 @@ encoder:
 船	hyhnr
 䒀	hyhoi
 𦨵	hyhon
+𦪂	hyhoo
 𦨎	hyhp
 𦩆	hyhqi
 艁	hyhqr
@@ -35445,9 +35455,9 @@ encoder:
 𬜘	hyjbc
 𥸡	hyjc
 𦪥	hyjca
-𦪁	hyjce
 𦩤	hyjck
 𬜖	hyjcm
+𦪁	hyjcn
 𦨟	hyje
 𮎕	hyjfc
 䑹	hyjfe
@@ -35492,6 +35502,7 @@ encoder:
 舯	hyl	1
 𥭴	hyl
 𲶯	hyld
+𦪺	hylfx	1
 䉸	hyll	1
 𥶁	hyll
 𥷁	hyll
@@ -35507,7 +35518,6 @@ encoder:
 舳	hylw
 艛	hylwv
 𦪓	hylx
-𦪺	hylxc	1
 𦪲	hylxc
 𫇟	hylyp
 舡	hym
@@ -36223,7 +36233,6 @@ encoder:
 𢌂	iaae
 𭚐	iabg
 𭙵	iabk
-𱁏	iacog
 𢊟	iahc
 𠫮	iahn
 廄	iaie
@@ -36508,6 +36517,7 @@ encoder:
 𣏩	id
 𪎗	ida	2
 𣈌	ida	1
+𪴞	idab	1
 𪪤	idam
 𪎧	idaph	1
 𪎥	idaph
@@ -36618,6 +36628,7 @@ encoder:
 𪎱	idmzb
 𪎔	idn
 𬼳	idn
+𮱜	idnd
 𪎠	idnin
 𪲭	idnlu
 𩞁	idoav
@@ -37569,7 +37580,6 @@ encoder:
 𭑋	igk
 𭚍	igkc
 𫸃	igkg
-𮷚	igkq
 𢌀	igkv
 𫷼	igli
 𫷼	iglk
@@ -37849,8 +37859,11 @@ encoder:
 𪲜	iid	1
 𣙅	iid
 𭩮	iid
+𰒮	iidl
 㷱	iif
+𡢜	iifv
 𫭶	iig
+𰍥	iigdi
 𫴶	iigi
 𪅩	iihhz
 剼	iihln
@@ -37950,6 +37963,8 @@ encoder:
 𮋇	iiss
 𢌹	iit
 𠔩	iitbc
+𫅞	iitgr
+𫅞	iitqr
 𦫏	iitt
 𠔰	iittc
 庬	iiuh
@@ -38003,7 +38018,6 @@ encoder:
 𪎘	ijcye
 𣗲	ijd
 𲟃	ijd
-𰒮	ijdl
 求	ije	2
 庋	ije	1
 𭣔	ije
@@ -38150,7 +38164,6 @@ encoder:
 𰆮	ikmmu
 𣤁	ikmno
 㢊	ikmr
-𩑐	ikmz
 𫷥	ikn
 𭙚	ikn
 為	iknf
@@ -38244,7 +38257,6 @@ encoder:
 鄘	ilbnl
 𢇧	ilbu
 𢈏	ilc	1
-𠔂	ilc
 𢉼	ilcb
 𢞢	ilcp
 𣙼	ild
@@ -39368,8 +39380,8 @@ encoder:
 𪋱	ipxmo
 𪋮	ipxyc
 𪋔	ipyaf
-𱋀	ipydf
 𪋝	ipydl
+𱋀	ipydt
 𪋗	ipyfd
 麈	ipyg
 𪊬	ipyhv
@@ -39727,6 +39739,7 @@ encoder:
 谁	isuog
 𢾥	isuye
 𢨭	isv
+𭚃	isva
 䋀	isvif
 𢩃	isvis
 𫧔	isvmg
@@ -39883,6 +39896,7 @@ encoder:
 𰵾	iubvk
 𰵽	iubx
 𨧒	iuc
+𮷳	iuc
 讼	iuci
 说	iucru
 𫍛	iucsh
@@ -40055,6 +40069,7 @@ encoder:
 𬱔	iumbo
 𬣙	iumd
 语	iumdr
+𬤅	iumem
 评	iumfj
 𫍶	iumgk
 𲂎	iumha
@@ -40089,7 +40104,6 @@ encoder:
 𰶍	iunbe
 𬣻	iuneg
 䜥	iunem	1
-𬤅	iunem
 诞	iunex
 𲂅	iunhe
 𰵌	iunhh
@@ -40104,6 +40118,7 @@ encoder:
 诡	iunmu
 𰵡	iunom
 𰵼	iunqd
+𬤅	iunrm
 诌	iuns
 诤	iunsd
 谄	iunx
@@ -40161,14 +40176,15 @@ encoder:
 𫍵	iuqsk
 𫩶	iur
 𲔶	iur
+𬣚	iur
 识	iurc
-𰵬	iurkn
 𪨈	iurli
 误	iurmk
 𫍩	iurob
 𬤨	iurrd
 谔	iurrs
 𬤠	iurru
+𰵬	iursn
 𬤥	iuruc
 𬣹	iuryo
 𰶈	iuseq
@@ -40232,7 +40248,6 @@ encoder:
 𰵠	iuve
 𬣦	iuvis
 𲂗	iuvvv
-𬣚	iuw
 𲱀	iuw
 谓	iuwb
 谡	iuwce
@@ -40487,9 +40502,10 @@ encoder:
 䥌	jaac
 𪇧	jachz
 𭄗	jacln
+𱁏	jacog
 𡨶	jaf
 賔	jahc
-𭶞	jahc
+𭶞	jahf
 𡩏	jahu
 𠦝	jaj	1
 龺	jaj
@@ -40626,7 +40642,7 @@ encoder:
 𲁃	jbmrv
 㯻	jbmsd
 𧞢	jbmsv
-𮴼	jbmui
+𮴼	jbmun
 𠁕	jbmxm
 𫴉	jbmz
 孛	jbnd	2
@@ -40648,6 +40664,7 @@ encoder:
 𲠮	jbonp
 𲚎	jboog
 𢆥	jboq
+𢂷	jbor
 𲓦	jbosl
 𡩴	jbou
 㯱	jboud	1
@@ -40711,11 +40728,11 @@ encoder:
 𡧼	jca
 𣌼	jca
 𱶺	jcac
-𥦏	jcad
 𥧤	jcafk
 𭔊	jcahi
 𱷌	jcahn
 𱷌	jcahq
+𥦏	jcak
 𮄍	jcalo
 䆨	jcamk
 𥦽	jcamo
@@ -40814,7 +40831,7 @@ encoder:
 𥩐	jcgcc
 窾	jcgfo
 窐	jcgg
-𰩔	jcgg
+𰩔	jcggg
 𥩄	jcggi
 𥧟	jcggp
 𥦛	jcggy
@@ -41193,12 +41210,12 @@ encoder:
 𥨸	jcqdb	1
 𥨱	jcqdb
 𱷟	jcqdb
-𥦤	jcqdj
 䆢	jcqdk
 𥦆	jcqhe
 窫	jcqhk
 𥥢	jcqi
 𥧏	jcqia
+𥦤	jcqjd
 𮄄	jcqmb
 𮄣	jcqmp
 窙	jcqnd	1
@@ -41410,6 +41427,7 @@ encoder:
 𣒐	jdd
 𪧲	jdde
 𤑖	jddf
+𫴘	jddf
 𤿖	jddhe
 𡪎	jddn
 𣳕	jde
@@ -41442,7 +41460,6 @@ encoder:
 𡦂	jdjnd
 𪥊	jdk
 𬄞	jdka
-𫴘	jdkf
 𭑓	jdki
 𡫝	jdkm
 𫡉	jdl
@@ -41496,8 +41513,8 @@ encoder:
 𥋩	jebu
 𧷄	jebuc
 𨩕	jec
-𢺺	jechs
 𮔉	jeci
+𢺺	jecsh
 宻	jecu
 檕	jed
 𱣀	jed
@@ -42669,7 +42686,7 @@ encoder:
 𡩯	jkcu
 𡩯	jkcv
 𰤬	jkdhe
-𫣚	jkdoo
+𫣚	jkdt
 𣸗	jke
 𠠙	jkfln
 𪆕	jkghz
@@ -42738,7 +42755,9 @@ encoder:
 𨆕	jkryo
 㔹	jks
 协	jksc
+𫝓	jksc
 𪧫	jksf
+𫝓	jkso
 𱚅	jksr
 協	jkss
 𢍛	jkt
@@ -42751,6 +42770,7 @@ encoder:
 𣦔	jkx
 𫜰	jkxuo	1
 𪘻	jkxuo
+𣂐	jkyj
 𧩥	jkymr
 𡧑	jkzk
 𫲹	jl
@@ -43013,7 +43033,6 @@ encoder:
 𰥺	jmoos
 𡪁	jmor
 𱚚	jmor
-𡩟	jmox
 𡧂	jmp
 𡧤	jmph
 𡧴	jmpk
@@ -43103,6 +43122,7 @@ encoder:
 𡧡	jmx
 𰃓	jmxhu
 㝞	jmxm
+𡩟	jmxo
 𱚃	jmy
 𧶎	jmyc
 𱷋	jmyiu
@@ -43940,6 +43960,7 @@ encoder:
 𭓷	jxfh
 𫴔	jxfp
 𫳊	jxg
+𮰏	jxhu
 𡨯	jxj
 𡩔	jxk
 𩝩	jxoav
@@ -45962,7 +45983,6 @@ encoder:
 𡮱	kifaf
 𲱺	kifo
 𤹙	kifu
-𡢜	kifv
 𲙦	kig
 𬏡	kih
 𬐋	kihag
@@ -46917,7 +46937,6 @@ encoder:
 辚	kqfdq
 𰟥	kqff
 𨐈	kqfmu
-𬨕	kqgbo
 𰺊	kqgce
 𰺙	kqgcw
 𤸟	kqgi
@@ -46964,6 +46983,7 @@ encoder:
 辘	kqixp
 𫟥	kqjbc
 𰺠	kqjbk
+𬨕	kqjbo
 𰺇	kqjmu
 𰺌	kqjnk
 𰺑	kqjnu
@@ -47428,7 +47448,6 @@ encoder:
 𤸡	ktlk
 瘽	ktlm
 刾	ktln
-𰄯	ktln
 疳	ktm		kt'm
 𤸶	ktmb
 颊	ktmbo
@@ -47540,7 +47559,6 @@ encoder:
 𢍽	kuip
 㞈	kuisb
 𡯰	kuit
-𠒩	kujbm
 𡯜	kujc
 𰍮	kujv
 𤵅	kuk
@@ -47597,7 +47615,6 @@ encoder:
 㞉	kutgm
 㞉	kutqm
 𡰝	kutrg
-𧰖	kutwt
 尲	kutxc
 㽾	kuu
 𡯭	kuumg	1
@@ -47614,7 +47631,6 @@ encoder:
 𡯏	kuyj
 𡰠	kuykq
 𡰠	kuynq
-𠒨	kuyrf
 𡰒	kuytg
 𡯳	kuytr
 㽱	kv
@@ -47853,6 +47869,7 @@ encoder:
 旧	la	2
 衵	la
 裮	laa
+𰴘	labhu
 𬁫	labm
 褞	labt	2
 𧛕	labu
@@ -48444,6 +48461,7 @@ encoder:
 𨵣	lcan
 𮗖	lcbbu
 𧟝	lcbe
+𠦺	lcfq
 𲔈	lche
 衳	lci
 𮨽	lciav
@@ -48614,6 +48632,7 @@ encoder:
 𧛾	lgit
 𬚪	lgk
 𫡊	lgkl
+𮷚	lgkq
 𲀴	lgl
 𫡈	lgll
 𳏮	lgmhz
@@ -48646,8 +48665,8 @@ encoder:
 𱖿	lgyy
 𦍍	lh
 袙	lha
+𫌙	lhaa
 𧟉	lhab
-𫌙	lhan
 𧚷	lhau
 襖	lhbk	1
 𬡢	lhbk
@@ -48886,6 +48905,7 @@ encoder:
 𫋆	lic	2
 𨮝	lic	1
 𧈢	lic
+𠔂	lic
 𧓪	licav
 𰳞	licbo
 𮓼	licc
@@ -48899,11 +48919,11 @@ encoder:
 䗄	lickl	1
 𧓸	lickl
 𱿿	lickn
-𫊦	licl
 𱍵	licmc
 𲿀	licmo
 螠	licmt
 蝤	licmw
+𫊦	licn
 𧋘	licnh
 𧋉	licor
 𧍕	licrl
@@ -49009,6 +49029,7 @@ encoder:
 蜷	lifsu
 蟬	lifwj	1
 𫊥	lig
+𰊈	lig
 蚺	ligb
 𧓜	ligbd
 𲿪	ligbt
@@ -50606,6 +50627,7 @@ encoder:
 𱍱	llbtu
 衴	llbu	1
 覑	llbuu
+𠔂	llc
 𤗉	llcip
 𠢥	llcks
 𱍵	llcmc
@@ -50778,7 +50800,6 @@ encoder:
 𤯽	llnm
 𢏇	llnn
 𨚓	llnnl
-𰻳	llnnl
 费	llno
 𰁰	llno
 𱭙	llno
@@ -50805,6 +50826,7 @@ encoder:
 𲭌	llok
 𭷌	llolw
 𭷊	lloni
+𰻳	llonl
 𪺥	llonp
 𱧙	llooo
 𱦻	lloop
@@ -51334,7 +51356,7 @@ encoder:
 𧘸	lpu
 𮖣	lpub
 𧛸	lpuu
-𰞆	lpv
+𰞆	lpvo
 𣬏	lpwlp
 𲥓	lpwmv
 冀	lpwtc
@@ -51423,7 +51445,6 @@ encoder:
 阌	lsbbe
 䘲	lsbe
 𰠇	lsbe
-𰴘	lsbhu
 𲈶	lsbhu
 𡲂	lsbm
 𤖾	lsbmr
@@ -51630,7 +51651,6 @@ encoder:
 𫔵	lsmgk
 𳈖	lsmgt
 𤗕	lsmhn
-𬮙	lsmhs
 𤘃	lsmhx
 襑	lsmi
 𨸅	lsmig
@@ -51649,6 +51669,7 @@ encoder:
 𰿯	lsmrt
 𨸆	lsmrw	1
 𤗚	lsmrw
+𬮙	lsms
 襤	lsmt	1
 𫔭	lsmt
 𳈗	lsmti
@@ -51881,8 +51902,8 @@ encoder:
 𧝙	ltgu
 𬡙	lthj
 𰴁	lthk
+𬡟	lthk
 𣃏	lthml
-𬡟	lthn
 𰚪	lthqu
 𬸡	lthym
 𧜿	ltib
@@ -52026,7 +52047,6 @@ encoder:
 𲣱	lvoku
 𩖅	lvokz
 袽	lvr
-𰿍	lvsmv
 𠃕	lvv
 𧜇	lvvu
 𧞪	lvvv
@@ -52700,6 +52720,7 @@ encoder:
 𫨊	mccr
 𪲠	mcd	1
 𡉊	mcg
+𠡕	mcgks
 夒	mche
 𧹃	mchec
 𡔈	mchng
@@ -52784,7 +52805,6 @@ encoder:
 𠄲	mdmv
 𬱀	mdmz
 𠃗	mdn
-𮱜	mdnd
 邘	mdnl
 𠩱	mdno
 𬅞	mdno
@@ -52877,6 +52897,7 @@ encoder:
 𡭕	mf
 𣎴	mf
 𭴃	mf
+𤓯	mf
 㫘	mfa
 𥘗	mfa
 𥚕	mfaa
@@ -54078,7 +54099,6 @@ encoder:
 璹	mggni
 𤧡	mggnl
 𰆡	mggo
-𮴙	mggo
 𬎓	mggow
 𤥴	mggp
 𤥐	mggr
@@ -54088,6 +54108,7 @@ encoder:
 𪼄	mggrv
 璈	mggsk
 瓄	mggwc
+𮴙	mggyo
 𭹍	mggz
 珀	mgha	2
 𤦝	mghab
@@ -54161,7 +54182,6 @@ encoder:
 瑀	mghlb	1
 瓆	mghlc	1
 班	mghlg
-𪉒	mghlm
 𠟦	mghln
 𤣺	mghlo
 𤫈	mghlp
@@ -54252,6 +54272,7 @@ encoder:
 𬸈	mghym
 𬸰	mghym
 𱉍	mghym
+𪉒	mghym
 𬎡	mghyp
 鳿	mghz	1
 𬷱	mghz
@@ -54290,6 +54311,7 @@ encoder:
 𤨵	mgiih
 瑯	mgiil
 𤩨	mgiip
+𬍙	mgij
 𬍥	mgijb
 㺷	mgijc
 球	mgije
@@ -54298,7 +54320,6 @@ encoder:
 𤣅	mgik
 𬌳	mgik
 𬍗	mgik
-𬍙	mgik
 𮴂	mgik
 𮴕	mgik
 𱯦	mgikd
@@ -54310,6 +54331,7 @@ encoder:
 𱯎	mgikm
 珑	mgikp	1
 𤨭	mgilb
+𪉒	mgilm
 𲯤	mgilo
 𤨫	mgilp	1
 𤥟	mgilp
@@ -54320,6 +54342,7 @@ encoder:
 𤦿	mgior
 𤦾	mgiov
 𪻙	mgipm
+𬍙	mgiq
 珆	mgir	1
 𦥅	mgird
 𲯵	mgirk
@@ -54475,7 +54498,6 @@ encoder:
 𦥌	mglga
 𤧎	mglgh
 班	mglig
-𪉒	mglim
 𫞨	mglit
 𪄕	mgliz	1
 𩔮	mgliz
@@ -55692,13 +55714,14 @@ encoder:
 𱰃	minwk
 𠇌	mio
 𩃠	miob
-𰡳	mioi
+𰡳	mioim
 𩃷	mioip
 𪵣	miomn
 𲨚	miomn
 霒	mion
 霼	miond	2
 𢎁	miov
+𰡳	mioy
 𢍼	mip
 𫺡	mip
 䝾	mipc
@@ -55723,10 +55746,8 @@ encoder:
 𮋔	miss
 𫨄	mit
 𤩺	mitgi
-𫅞	mitgr
 𰆫	mitgt
 𱄌	mithu
-𫅞	mitqr
 𩆦	mitwa
 𩅾	mitzv
 𫡶	mitzv
@@ -55780,7 +55801,6 @@ encoder:
 𫜃	mjhym
 𱉊	mjhym
 鳱	mjhz	1
-𪀛	mjhz
 𢧎	mji
 𭙃	mjiav
 麉	mjixp
@@ -55833,6 +55853,7 @@ encoder:
 㕆	mjr
 𫨒	mjre
 㔚	mjrks
+𦧆	mjrm
 頢	mjrmz
 𣢯	mjrno
 𫕛	mjrog
@@ -56149,7 +56170,6 @@ encoder:
 𤰱	mllm	1
 𣅯	mllm
 𠄙	mlln
-𤓯	mllo
 覀	mllw
 工	mlm	1	m
 𳅒	mlmcw
@@ -56240,6 +56260,7 @@ encoder:
 𥚴	mmfmz
 祁	mmfnl
 𠴅	mmfr
+𪠹	mmfr
 𱺋	mmftf
 𥘖	mmfv
 𢼗	mmfye
@@ -56252,7 +56273,6 @@ encoder:
 𣱌	mmhup
 𱉖	mmhym
 云	mmi
-𭁪	mmib
 𧴳	mmic
 𣐂	mmid
 𰁛	mmie
@@ -56268,6 +56288,7 @@ encoder:
 𮨀	mmimz
 䢵	mminl
 𣱉	mmip
+𭁪	mmiq
 𢍞	mmit
 𬼾	mmit
 𱛈	mmiu
@@ -56514,7 +56535,6 @@ encoder:
 𭮋	mnfmu
 𣧖	mnfo
 𥘦	mnfok
-𪠹	mnfr
 型	mng	4
 𣧅	mng	2
 𡏵	mng	1
@@ -56593,6 +56613,7 @@ encoder:
 殦	mnhz	3
 鴷	mnhz	1
 𩾚	mnhz
+𪀛	mnhz
 歹	mni	1	mn'i
 𣧌	mni
 𬎤	mni
@@ -56636,7 +56657,7 @@ encoder:
 𣧨	mnjbh
 殖	mnjbm	1
 𣨩	mnjbm
-𰙽	mnjbt
+𰙽	mnjbm
 殖	mnjbv
 𬻣	mnjch
 𣪀	mnjcz
@@ -57150,7 +57171,6 @@ encoder:
 𧲗	mohkb
 𳐃	mohm
 𣂡	mohml
-䝈	mohmu	1
 𧱒	mohmu
 豛	mohne	1
 𧰵	mohne
@@ -57164,6 +57184,7 @@ encoder:
 甤	mohqm	1
 𧱚	mohsb
 豟	mohsn	1
+䝈	mohsu	1
 䰱	mohwi	1
 𩳥	mohwi
 鹀	mohym
@@ -57229,12 +57250,12 @@ encoder:
 豣	momjj
 豣	momkj
 𠃻	mommn
-䝈	mommu
 𧰩	momn
 𧲏	momoo
 𱤺	momoo
 𥔩	momr
 豩	momso
+䝈	momsu
 豜	momt
 瓷	momun	3
 𤮹	momun	1
@@ -57449,6 +57470,7 @@ encoder:
 𭆇	mqjo
 𠪏	mqjv
 𭆌	mqkk
+𧋳	mqli
 𭠠	mqmqi
 𥒽	mqmr
 𠨶	mqo
@@ -57472,7 +57494,6 @@ encoder:
 䃏	mrahm
 𭄓	mrahn
 𰦸	mraj
-𥘀	mrajv
 𱴪	mrajv
 𥑲	mram
 碭	mramh
@@ -57504,6 +57525,7 @@ encoder:
 礘	mravf
 𲳿	mrawe
 𥖉	mrayf
+𥘀	mrayv
 䑚	mrb
 𱳮	mrb
 硼	mrbb
@@ -57810,8 +57832,8 @@ encoder:
 䂨	mrhmy
 矶	mrhn	2
 𫇔	mrhn
+𬒋	mrhnd
 砓	mrhne	3
-𬒋	mrhne
 碸	mrhni	3	mrhn'i
 矾	mrhni	2	mrhn'i
 砜	mrhnk		mrhn'k
@@ -58172,7 +58194,6 @@ encoder:
 互	mrm	3
 矼	mrm	2
 𠄸	mrm
-𦧆	mrm
 𬑹	mrm
 𰦶	mrmam
 𥑉	mrmau
@@ -58249,6 +58270,7 @@ encoder:
 𪿟	mrmmv
 矴	mrmn	2
 𠶘	mrmn
+𭇄	mrmn
 𨚎	mrmnl
 𥒂	mrmnn
 哥	mrmnr	2
@@ -58354,7 +58376,6 @@ encoder:
 硧	mrnib
 䃨	mrnii
 𥒥	mrnin
-𭁰	mrnin
 𥒊	mrnir
 𲳗	mrniy
 𥕵	mrnjk
@@ -58735,8 +58756,8 @@ encoder:
 䃍	mrtho
 𪿾	mrthw
 𪁞	mrthz
+𮵕	mrtih
 礡	mrtii
-𮵕	mrtio
 𮁔	mrtis
 𱴙	mrtjb
 𬒦	mrtjr
@@ -59366,7 +59387,6 @@ encoder:
 𡡕	mtov
 鷢	mtoz
 憇	mtp	2
-𢣡	mtp
 𪫵	mtp
 𠪸	mtpd
 𬤷	mtppj
@@ -59449,6 +59469,7 @@ encoder:
 𨣓	mubt	1
 𥂘	mubt
 𧹁	mubuc
+𮚋	mubuc
 𳆫	muc
 𣓢	mud
 㝴	mudi
@@ -59460,7 +59481,6 @@ encoder:
 𡎺	mug
 𰉸	mug
 𠨦	mugil
-𠡕	mugks
 𲊄	mugr
 𠒜	muhau
 𰨩	muhd
@@ -59637,6 +59657,7 @@ encoder:
 𢆰	mvi
 𢁴	mvib
 𩿒	mvihz
+𬷨	mvihz
 𠢑	mviks
 鄏	mvinl	1
 𨚏	mvinl
@@ -60617,7 +60638,6 @@ encoder:
 𩿳	mxhz
 𭭹	mxihp
 𭭮	mxisb
-𧻂	mxiu
 𬆄	mxjbm
 𢻗	mxje
 𣦰	mxjlk	1
@@ -60894,7 +60914,7 @@ encoder:
 𩅿	mzeii
 𩃦	mzeir
 霈	mzejb	1
-𩅠	mzejb
+𩅠	mzejl
 𩃱	mzejp
 𲊏	mzeka
 𮦨	mzeko
@@ -61305,12 +61325,12 @@ encoder:
 𱁫	mzogg
 靍	mzogz	1
 靏	mzogz
+𩃥	mzohb
 𩄸	mzohe
 𫕤	mzohg
 䪾	mzohh
 𩃐	mzohi
 𩃐	mzohm
-𩃥	mzohn
 䴒	mzohz
 𲉷	mzoi
 𩄈	mzoii	1
@@ -61906,6 +61926,7 @@ encoder:
 𧤆	nbnnf
 𮗦	nbno
 䚨	nbnoe
+𧤔	nbnoe
 𧤠	nbnqd
 𧥓	nbnri
 𧤾	nbnzb
@@ -62052,7 +62073,6 @@ encoder:
 斛	nbyj
 觪	nbyl
 䜐	nbymr
-𧤔	nbyoe
 䚝	nbyoj
 𧤧	nbype
 𧤥	nbypk
@@ -62185,6 +62205,7 @@ encoder:
 𭓈	ndmpx
 𪫀	ndmq
 𭓏	ndmrw
+𡥢	ndmuf
 𬎨	ndmun
 孲	ndmxm
 孺	ndmzb
@@ -62252,7 +62273,6 @@ encoder:
 孔	ndu
 𱙵	ndu
 𡦒	nduap
-𡥢	ndumf
 𱙹	nduu
 𡥃	ndv
 𭓂	ndvif
@@ -62890,7 +62910,6 @@ encoder:
 𮬎	nfkhw
 𩶼	nfkic
 𩶼	nfkid
-𩷮	nfkiv
 䱁	nfkj
 𩵲	nfkk
 鯑	nfkkb
@@ -63145,7 +63164,6 @@ encoder:
 𩺠	nfnzw
 魞	nfo	2
 魜	nfo	1
-𫡓	nfo
 鰒	nfoae
 䱽	nfoar
 魶	nfob
@@ -63547,6 +63565,7 @@ encoder:
 鰓	nfwp
 𬵝	nfwpp
 鮰	nfwr		nfw'r
+𬵈	nfws
 𬵫	nfwtc
 𩺷	nfwtj
 𳍴	nfwvf
@@ -63600,6 +63619,7 @@ encoder:
 𫙢	nfyid
 鯍	nfyiu	1
 鯍	nfyiv
+𩷮	nfyiv
 𩵬	nfyj
 𬵯	nfyje
 鰱	nfyjj
@@ -63941,7 +63961,6 @@ encoder:
 勈	nibks
 𩒼	nibmz
 恿	nibp	1
-𠤓	nibp
 甬	nibq		nib'q
 𮗠	nibq
 𡖛	nibr	1
@@ -64138,6 +64157,7 @@ encoder:
 𨾑	njog	1
 𨾐	njog
 𢏋	njp
+𠤓	njp
 𢏆	njr
 𩱍	njrz
 𩡵	njsqf
@@ -65480,7 +65500,6 @@ encoder:
 𪀗	nmuhz
 𳎢	nmujf
 𡏸	nmukg
-𦓛	nmumb
 頠	nmumz
 𮬝	nmuni
 䣀	nmunl
@@ -65597,7 +65616,6 @@ encoder:
 𤑨	nnf	3
 𤑜	nnf	2
 𤉥	nnf	1
-𤆒	nnf
 𬼹	nnf
 𭶡	nnf
 𱪼	nnf
@@ -65620,6 +65638,7 @@ encoder:
 𣪈	nnhne
 𩘠	nnhni
 𱃌	nnhni
+𫡓	nnho
 𱉉	nnhym
 𪆀	nnhz
 𬶼	nnhz
@@ -65829,6 +65848,7 @@ encoder:
 𱂍	nolsm
 𩈁	nolsy
 𭚹	nolu
+𩙻	nolyp
 𢀖	nom
 𢎮	nom
 𮱶	nomg
@@ -66015,7 +66035,6 @@ encoder:
 强	nrli	1
 𭚼	nrlu
 𰐓	nrmm
-𭇄	nrmn
 𲉦	nrmrr
 𰐘	nrms
 𢐄	nrmso
@@ -66170,7 +66189,6 @@ encoder:
 𢐳	ntlb
 彉	ntlc
 𢑁	ntlx
-𩙻	ntlyp
 𭚩	ntm
 㣁	ntmb
 彉	ntmc
@@ -66458,6 +66476,7 @@ encoder:
 𬳐	nuujf
 𢐍	nuuk
 𩠊	nuumb
+𦓛	nuumb
 𬲿	nuumr
 𨞭	nuunl
 𬲴	nuur
@@ -66514,7 +66533,6 @@ encoder:
 𲏊	nvg
 𭙉	nvi
 𢏛	nvif
-𬷨	nvihz
 𢎺	nvil
 𢐓	nvn
 𡤺	nvnii
@@ -66574,7 +66592,6 @@ encoder:
 𪹌	nwpf
 𮨞	nwpmz
 𣬋	nwpp
-𬵈	nws
 彃	nwtj
 龟	nwu
 𱍆	nwuf
@@ -66763,6 +66780,7 @@ encoder:
 𱎵	oamg
 偒	oamh	2
 𠏑	oamh
+𬀷	oamh
 𠊚	oami
 𲐥	oamj
 𭧝	oamjs
@@ -66784,7 +66802,6 @@ encoder:
 𠑆	oanx
 𩚁	oap
 㑥	oaph	1
-𬀷	oaph
 倱	oapp	1
 𲓙	oapru
 𲓙	oapsu
@@ -67207,6 +67224,7 @@ encoder:
 㑛	odl
 𫣻	odlc
 𠍏	odlk
+𫶨	odlll
 𱏔	odlo
 𠇾	odm
 𨢮	odmcw
@@ -67287,12 +67305,10 @@ encoder:
 𠋺	oeii
 𠎢	oeip
 𱘳	oek
-𭍟	oem
 𰂂	oem
 𠉺	oemb
 𬯰	oemfu
 𫲫	oend
-𩜔	oeoav
 傩	oeog
 䨇	oeoge
 𠈹	oeok
@@ -67358,9 +67374,9 @@ encoder:
 儝	offd
 𠑄	offe
 𠐓	offi
+𠌻	offj	1
 㒌	offn	3
 𠎽	offn	2
-𠌻	offn	1
 𠋴	offn
 僗	offs
 𫤔	offz
@@ -67495,6 +67511,7 @@ encoder:
 犫	oghq
 𬯱	oghqr
 𩁗	oghrg
+𨉃	oghsh
 鹤	oghym	1
 𬸊	oghym
 𲍾	oghym
@@ -67776,7 +67793,6 @@ encoder:
 𫣓	ohoi
 傱	ohoo	1
 𫤐	ohoo
-𤈯	ohop
 倃	ohor	1
 𠍹	ohor
 仛	ohp	3
@@ -68368,6 +68384,7 @@ encoder:
 𩚨	oiom
 餘	oiomd
 餁	oiomg
+𫗐	oiomg
 𮩅	oiomk
 𩜞	oioml
 𩚤	oiomn
@@ -68553,10 +68570,10 @@ encoder:
 𮨿	oitl
 𩞘	oitlb
 𩞩	oitlc
+𮩘	oitlf
 䭊	oitlk
 饉	oitlm
 𩝨	oitlp
-𮩘	oitlp
 𩚵	oitm
 𩝳	oitmb
 𩞩	oitmc
@@ -69729,13 +69746,13 @@ encoder:
 俹	omxm
 僫	omxp	2
 𪘓	omxuo
+𬺇	omxuo
 𠑚	omxv
 𬽥	omy
 𱎜	omy
 𨤾	omyc
 𫘶	omyrb
 𫘶	omysb
-𬺇	omyuo
 㑯	omz
 儒	omzb
 𫣼	omzd
@@ -70432,6 +70449,7 @@ encoder:
 𮣵	opeee
 𰾈	opefh
 钗	opei		ope'i
+𮸇	opemn
 铴	openh
 铎	opeq
 钬	opf
@@ -70450,7 +70468,7 @@ encoder:
 𬭸	opfdq
 镂	opfdv
 锬	opff
-𮸡	opff
+𮸡	opfff
 钞	opfh
 𫔕	opfkz
 𰽵	opfmu
@@ -70585,9 +70603,9 @@ encoder:
 𮸆	opik
 钹	opike
 𬭝	opikh
-𬬶	opiki
 𰽦	opikp
 𰾋	opikq
+𬬶	opiks
 镛	opilb
 𫟻	opill
 𰾯	opilr
@@ -70692,6 +70710,7 @@ encoder:
 帒	oplb
 𮱳	oplb
 𫓭	oplbk
+𬬵	oplbu
 铿	opleg
 𮸖	oplet
 𧊇	opli
@@ -70837,7 +70856,6 @@ encoder:
 𰾟	opoae
 钠	opob
 𨱎	opobn
-𬬵	opobu
 𰽮	opodi
 𲈀	opofm
 锥	opog
@@ -70854,7 +70872,6 @@ encoder:
 𲇿	opomc
 𮸋	opomd
 铨	opomg	1
-𫗐	opomg
 𰽻	opomg
 𬭇	opomi
 𮩅	opomk
@@ -71017,8 +71034,8 @@ encoder:
 𮨿	optl
 镨	optla
 𨱑	optlc
+𮩘	optlf
 锳	optlk
-𮩘	optlp
 钳	optm		opt'm
 𬭮	optmb
 𮩙	optmf
@@ -72022,6 +72039,7 @@ encoder:
 𩚨	osom
 餘	osomd
 餁	osomg
+𫗐	osomg
 𮩅	osomk
 𩜞	osoml
 𩚤	osomn
@@ -72185,10 +72203,10 @@ encoder:
 𮨿	ostl
 𩞘	ostlb
 𩞩	ostlc
+𮩘	ostlf
 䭊	ostlk
 饉	ostlm
 𩝨	ostlp
-𮩘	ostlp
 𩚵	ostm
 𩝳	ostmb
 𩞩	ostmc
@@ -72402,7 +72420,7 @@ encoder:
 𠍆	othn
 𬾷	otho
 儰	otif
-𫢭	otii
+𫢭	otis
 𰂗	otjb
 𠍤	otjd
 𲑜	otjg
@@ -73244,7 +73262,6 @@ encoder:
 𢥟	paud
 𪬢	paus
 恨	pav
-𰀏	pav
 𡘬	pavk
 𢢚	pavo
 䭬	pavvu
@@ -73429,6 +73446,7 @@ encoder:
 𢥱	pdwa
 𱞫	pdwf
 乸	pdwyi		pdwy'i
+𱂏	pdya
 𢻫	pdye
 𬃯	pdyg
 𢗷	pe
@@ -73458,6 +73476,7 @@ encoder:
 𠭢	pett
 𫺈	pev
 𭅅	pev
+𢞮	pewr
 灳	pf	2
 𢖹	pf
 𭴁	pf
@@ -73849,7 +73868,6 @@ encoder:
 𬱄	piemz
 𰑦	pifm
 𢙔	pifu
-𮲋	pigh
 慽	pihf
 𢣝	pihh
 㤜	pihi
@@ -73885,7 +73903,6 @@ encoder:
 惨	pikh	1
 㤶	pikh
 𢘀	pikk
-𫺝	piko
 𢘙	pikp
 𱞅	piks
 忧	piku
@@ -73893,6 +73910,7 @@ encoder:
 慷	pile
 𫧆	pilf
 𠚸	piln
+𫺝	pilo
 𢚕	pilp
 𢡒	pilx
 匀	pim
@@ -74160,6 +74178,7 @@ encoder:
 𡘅	pkvd
 忡	pl
 𬺾	pl
+𰖴	pla
 𤌝	plbf
 𢘚	plbi
 怏	plbk
@@ -74177,7 +74196,6 @@ encoder:
 㦎	plgm	1
 𢟸	plgm
 𢙧	plgu
-𰖴	plh
 𢘷	pli	1
 𠣜	pli
 𧍀	plii	1
@@ -74510,6 +74528,7 @@ encoder:
 𢥵	poge
 憔	pogf	1
 𢦄	pogg
+𮲋	pogh
 𭟩	pogo
 𱟚	pogr
 懏	pogs
@@ -74659,8 +74678,8 @@ encoder:
 𫚰	pphz
 㣿	ppi	1
 𢗕	ppi
+𰚌	ppie
 𢗋	ppim
-𰚌	ppite
 毕	ppj
 㩺	ppje
 𨋅	ppjwj
@@ -74773,6 +74792,7 @@ encoder:
 𮠐	prbnl
 怾	prc
 𰑠	prd
+𤿘	prdhe
 𭴔	prf
 悜	prhg
 𤫱	prhio
@@ -74987,8 +75007,8 @@ encoder:
 𢞡	ptgb
 𢟣	ptge
 𱞦	ptge
+𢤻	ptgh
 𢣂	ptgi
-𢤻	ptgi
 𱞸	ptgk
 𫺳	ptgm
 𪬝	ptgp
@@ -75091,7 +75111,6 @@ encoder:
 慊	ptxc
 𪭆	ptxe
 𰒑	ptxf
-𱂏	ptya
 𱍦	ptybs
 𢤦	ptyg
 𫻟	ptyp
@@ -75604,6 +75623,7 @@ encoder:
 捑	qavk
 𢶆	qavo
 摱	qawe
+𫽺	qawe
 𢶔	qaws
 𢶹	qaya
 𢾀	qaye
@@ -76074,7 +76094,6 @@ encoder:
 𱋘	qeefh
 𢶣	qeem
 𫾀	qeev
-𰞼	qef
 𱫰	qef
 𬹈	qefb
 𱋕	qefd
@@ -76190,7 +76209,6 @@ encoder:
 𬏆	qew
 𱋙	qewd
 𢹅	qewi
-𢞮	qewr
 𫧮	qey
 𱋍	qeyg
 𱋪	qeyjr
@@ -76322,7 +76340,6 @@ encoder:
 搕	qgit
 𭡟	qgiv
 㔼	qgj
-𢶪	qgji
 𡙱	qgk
 𫾓	qgki
 𢴇	qgli
@@ -76484,7 +76501,6 @@ encoder:
 揰	qhjg	2
 𪮜	qhjg
 挿	qhjl	1
-揷	qhjl
 捶	qhjm	1
 𢷙	qhjm
 𲡥	qhjn
@@ -76494,6 +76510,7 @@ encoder:
 揗	qhju
 𭡿	qhjv
 插	qhjx
+揷	qhjx
 𱠬	qhjz
 契	qhk	2
 扷	qhk
@@ -76530,7 +76547,6 @@ encoder:
 抓	qhlo	2
 掀	qhlo	1
 𢴩	qhlq
-𢩰	qhlv
 㨨	qhlw
 𢹱	qhlx
 𲢻	qhlz
@@ -76561,6 +76577,7 @@ encoder:
 𢳽	qhne
 𢱚	qhni
 𢸕	qhnj
+𢩰	qhnl
 擨	qhno
 𢷩	qhnx
 揝	qhoa
@@ -76718,8 +76735,8 @@ encoder:
 𢲽	qhyb
 𫽐	qhyd
 搬	qhye
+𰔙	qhye
 𰔁	qhyf
-𰔙	qhyhe
 𢲎	qhyk
 𢰓	qhyl
 䛚	qhymr
@@ -76960,7 +76977,6 @@ encoder:
 𪮿	qixe
 𲣂	qixe
 摝	qixp
-𱌟	qixuo
 𧚝	qiyhv
 𬡓	qiyhv
 𮖖	qiyhv
@@ -77037,6 +77053,7 @@ encoder:
 𲡽	qjds
 技	qje	3
 𫽂	qjeh
+𰓣	qjei
 𱠨	qjfb
 擯	qjfc
 𢯱	qjfe
@@ -77056,6 +77073,7 @@ encoder:
 擮	qjig	1
 𢶋	qjig
 𱠲	qjii
+𢶪	qjij
 㩥	qjim
 𰔈	qjir
 𭢚	qjiv
@@ -77100,7 +77118,6 @@ encoder:
 𩑚	qjmz
 艳	qjnau	1
 𲢣	qjnd
-𰓣	qjni
 邦	qjnl	1
 𫡗	qjnq
 𳂄	qjnt
@@ -77281,6 +77298,7 @@ encoder:
 抪	qklb	1
 𪭬	qklb
 拵	qkld
+𰓚	qkld
 螯	qkli	3
 蛰	qkli	2
 𧉾	qkli	1
@@ -77311,7 +77329,6 @@ encoder:
 𬚉	qkn
 𢬐	qkna
 𲑶	qknau
-𰓚	qknd
 𰓟	qknd
 𢬋	qkng
 执	qkni	1
@@ -77427,6 +77444,7 @@ encoder:
 捸	qle
 𰓱	qleg
 𤄌	qleif
+𰝙	qleqb
 𫽝	qlet
 烲	qlf	2
 焎	qlf	1
@@ -77596,6 +77614,7 @@ encoder:
 𱋜	qmeog
 抔	qmf
 𱟭	qmf
+𰞼	qmf
 擟	qmfb
 𢷋	qmfi
 抨	qmfj
@@ -77805,7 +77824,6 @@ encoder:
 𭠏	qmy
 𢶘	qmyg	1
 𢭘	qmyg
-𬯷	qmypg
 𢪪	qmys
 𢸲	qmza
 擩	qmzb	1
@@ -78217,7 +78235,6 @@ encoder:
 摿	qoya
 擒	qoyb
 𢻳	qoye
-𣂐	qoyj
 𢳺	qoyk
 𭡩	qoyr
 𬀁	qoyso
@@ -78439,11 +78456,11 @@ encoder:
 𢮺	qrbu
 抧	qrc
 𪭷	qrd
+𣕔	qrd
 𢴙	qrdo
 𦒺	qre
 𭠘	qre
 𤋒	qrf	1
-𣕔	qrf
 𲫧	qrf
 挰	qrhg
 𱟺	qrhl
@@ -78621,11 +78638,11 @@ encoder:
 𭣄	qsmu
 㼥	qsmun
 掁	qsmv
-𬰷	qsncr
 𢵔	qsnd
 𱂃	qsnhe
 𭡂	qsni
 𫖖	qsnot
+𬰷	qsnyr
 択	qso	3
 𩏼	qsob
 𬰴	qsodi
@@ -78688,7 +78705,6 @@ encoder:
 𩏾	qsue
 𢭮	qsuk
 𫼿	qsuk
-𩏾	qsume
 𢭄	qsup
 掘	qsuu	5
 𰓫	qswl
@@ -79080,6 +79096,7 @@ encoder:
 擉	qwli
 𲢋	qwli
 擇	qwll
+𢪾	qwll
 𫽋	qwln
 𱠌	qwln
 擺	qwlp	1
@@ -80112,7 +80129,6 @@ encoder:
 𡂰	rfql
 𭌨	rfrhq
 𤑽	rfrtf
-𡄱	rfryo
 𪠽	rfs
 𫪤	rfsh
 啳	rfsu
@@ -80586,6 +80602,7 @@ encoder:
 𫪭	rihm
 𲖚	rihm
 𱔀	rihn
+𡄱	riho
 𠿑	rihp
 𡂔	rihp
 哞	rihq
@@ -80613,7 +80630,6 @@ encoder:
 𲔰	rije
 𠺟	rijj
 𭊚	rijo
-𰈾	rijz
 吠	rik	1
 𠲦	rik
 𭇀	rik
@@ -80706,6 +80722,7 @@ encoder:
 嗻	ritf
 哤	riuh
 𱓤	riuu
+𰈾	riuz
 𠻴	rivb
 𭇜	rive
 啷	rivl	1
@@ -81332,6 +81349,7 @@ encoder:
 𠺱	rmnp
 𭇟	rmnp
 呵	rmnr
+𭇎	rmnr
 𡂍	rmnt
 𲗛	rmnt
 𱔗	rmnv
@@ -81364,9 +81382,7 @@ encoder:
 𠿴	rmri
 𠹶	rmrj
 𡀬	rmrj
-𠵪	rmrk
 𠯞	rmrm
-𭇎	rmrn
 𠻅	rmro
 𲗈	rmro
 𡂳	rmrr	1
@@ -81548,6 +81564,7 @@ encoder:
 𭊞	rnks
 吲	rnl	1
 𨙫	rnl
+𠰀	rnl
 𡃴	rnlb	1
 𠶴	rnlb
 𲗃	rnlb
@@ -81745,7 +81762,6 @@ encoder:
 𠼏	rojk
 𭈓	rojk
 𱒴	rojr
-𫪢	rojv
 𭈄	rojz
 呚	rok	3
 𪥒	rok	2
@@ -81796,6 +81812,7 @@ encoder:
 啥	romr	1
 哬	romr
 𲕋	romu
+𫪢	romv
 吃	ron	1
 吟	ron
 嗿	ronc
@@ -82271,6 +82288,7 @@ encoder:
 𠴔	rrmg
 𢆔	rrmj
 咢	rrmjs
+𠵪	rrmk
 𤕧	rrmkk
 咢	rrmks
 𢃋	rrmlb
@@ -82343,12 +82361,12 @@ encoder:
 𠵬	rrre
 𡅝	rrre
 𡄃	rrrf
-𰏬	rrrf
 𡍸	rrrg
 𠻝	rrrh
 𳏏	rrrhz
 嘽	rrrj	1
 𠵀	rrrj
+𰏬	rrrj
 㘙	rrrk
 𡄛	rrrkr
 𲒯	rrrln
@@ -82614,19 +82632,19 @@ encoder:
 𠤁	rspsu
 𲖭	rsqa
 嗎	rsqf
+𰇰	rsqi
 哪	rsql	1
 𫫆	rsql
 𱓪	rsqmb
-𰇰	rsqn
 𡂣	rsqw
 𠰐	rsr
 𨜝	rsrau
 𪢎	rsrg
 𠷲	rsri
 𠳯	rsrjs
-𠳯	rsrks
 噼	rsrl	1
 𠹴	rsrl
+𠳯	rsrms
 𡂿	rsro
 𱕔	rsrp
 𡀳	rsrq
@@ -84611,7 +84629,6 @@ encoder:
 𲗐	rybu
 𡄶	rybz
 𠯿	ryc
-𭇅	ryc
 𭇊	ryc
 咬	ryck	1
 噺	rycl
@@ -84627,6 +84644,7 @@ encoder:
 噋	rydk
 㗥	rydl	1
 𠻣	rydl
+𭇅	rye
 𰈿	ryej
 𩐉	ryem
 𱔽	ryeu
@@ -87058,7 +87076,6 @@ encoder:
 𨲴	sitwb
 𨲳	sitwv
 𮤀	sitys
-𭅲	siu
 𨲲	siuav
 𨲔	siuce
 𮤆	siuce
@@ -87120,7 +87137,6 @@ encoder:
 𦖀	sjbnd
 䏅	sjbof
 𦕘	sjbq
-䯾	sjbqr	2
 䎻	sjbqr	1
 𦖉	sjbtv
 𮋴	sjbun
@@ -87629,6 +87645,7 @@ encoder:
 𡰯	slb
 𭘒	slb
 鼊	slbaa
+𡲇	slbi
 刷	slbln
 𡥭	slbnd
 𦣧	slbtt
@@ -87673,7 +87690,6 @@ encoder:
 𦣣	sli
 𧈟	sli
 𭕛	sli
-𡲇	slib
 𠥨	slii
 𢻮	sliok
 𠦁	slj
@@ -87971,7 +87987,6 @@ encoder:
 骑	smkmr	1
 𬳹	smkms
 㞘	smko
-𩨁	smkqa
 𱅆	smkr
 𢑕	smks	1
 𠡿	smks
@@ -88028,8 +88043,8 @@ encoder:
 骦	smmzu
 𡰨	smn
 𡦋	smnd
+𣕡	smnd
 𩨃	smneq
-𣕡	smnf
 𱅂	smnhe
 𱅨	smnhs
 𪧹	smni	1
@@ -88074,6 +88089,7 @@ encoder:
 驹	smpr
 𮹄	smpu
 𬴃	smqjr
+𩨁	smqka
 𮹉	smqmb
 𡲄	smqq
 司	smr
@@ -88202,7 +88218,7 @@ encoder:
 𲨀	snhne
 夛	sni
 𱝠	snib
-𰅫	snim
+𰅫	snil
 㞔	snin
 𭅚	snin
 㔰	sniy
@@ -88606,6 +88622,7 @@ encoder:
 𲹒	ssg
 𦐘	ssgb
 𢑫	ssgcg
+𦒏	ssggu
 鸐	ssghz
 𲞦	ssgi
 𲞦	ssgk
@@ -88668,10 +88685,10 @@ encoder:
 翇	ssike
 𰭡	ssike
 翇	ssikk
-𰭥	ssikm
 䎉	ssim	2
 𦑌	ssim	1
 𡰳	ssim
+𰭥	ssim
 𢑶	ssioh
 𢑻	ssios
 𦏵	ssip
@@ -88695,7 +88712,7 @@ encoder:
 𮋌	ssjm
 𦑈	ssjo
 𦒎	ssjp
-𲹠	ssjqp
+𲹠	ssjp
 𡱷	ssju
 𫅨	ssjwj
 𰋝	ssk
@@ -88847,7 +88864,6 @@ encoder:
 羿	sst	1
 𢍴	sst
 𮊾	sstc
-𦒏	sstgu
 𫖈	sstlj
 𦒁	sstm
 𪴲	sstno
@@ -88867,7 +88883,6 @@ encoder:
 翼	sswtc
 𦒠	sswv
 𦐮	ssya
-𲹘	ssybr
 𮋂	ssyck
 𪩩	ssyco
 𫅯	ssydl
@@ -88882,6 +88897,7 @@ encoder:
 𲹟	ssyo
 翠	ssyoj
 𲞡	ssyr
+𲹘	ssyr
 翯	ssyrb	1
 翯	ssysb
 翌	ssyt	1
@@ -88897,7 +88913,6 @@ encoder:
 𡮼	stfh	1
 𡮻	stfh
 𪣿	stg
-𣜆	stgr
 𲜾	stgt
 𫵨	sthbn
 㲯	sthqu	1
@@ -88983,6 +88998,7 @@ encoder:
 𫛵	suhym
 𳐂	suhym
 𩾠	suhz
+𭅲	sui
 𭯢	suiav
 𥜀	suifm
 𫵣	suije
@@ -89534,7 +89550,6 @@ encoder:
 𣃄	tbhml
 𫿹	tbhml
 䒮	tbhn	1
-𦬮	tbhn
 𪵒	tbhne	1
 𣪚	tbhne
 𳋅	tbhni
@@ -89587,6 +89602,7 @@ encoder:
 𦮯	tbln
 𬝤	tblo
 𬝂	tblu
+𦬮	tblu
 𭬽	tblyd
 苴	tbm	1
 𰰡	tbm
@@ -89667,7 +89683,6 @@ encoder:
 𩕱	tbomz
 荝	tbon
 𦿦	tbon
-𰃬	tbon
 𨞫	tbonl
 𲼶	tboo
 萞	tbop
@@ -90018,6 +90033,7 @@ encoder:
 𣏼	td
 𱢯	tda
 𦻽	tdab
+𰲌	tdae
 𦼴	tdah
 𦳘	tdam	1
 𦼰	tdav	1
@@ -90028,7 +90044,6 @@ encoder:
 𮓇	tdbbe
 𦹶	tdbc
 𦵪	tdbe
-𰲌	tdbe
 蓛	tdbk
 𠞁	tdbln
 𦳘	tdbm	2
@@ -90280,7 +90295,6 @@ encoder:
 𬟉	tejp
 𰲆	tejr
 𦴴	tejv
-𦺁	tekd
 𧅐	tekf	1
 𧀪	tekf
 𧃉	tekf
@@ -90434,6 +90448,7 @@ encoder:
 𱽼	tey
 薃	teyb
 𮶱	teyd
+𦺁	teyd
 蔋	teye
 𫈞	teyi
 𦯻	teyk
@@ -90538,6 +90553,7 @@ encoder:
 𮑴	tfnk
 𫊈	tfnq
 𧂒	tfof
+𰲑	tfoll
 𢝑	tfop
 䓎	tfpi
 𰱙	tfpi
@@ -90735,6 +90751,7 @@ encoder:
 𱻌	tgmo
 𥂯	tgmt
 𤮴	tgmun
+𫅏	tgmx
 𱂗	tgmz
 𦍮	tgng
 薵	tgni	1
@@ -90972,7 +90989,6 @@ encoder:
 𦵝	thet
 𦽮	thev
 苳	they
-𤈩	thf
 苸	thfd
 𪈧	thfhz
 𦸝	thfp
@@ -91479,7 +91495,6 @@ encoder:
 𮸮	tjbhu
 䩵	tjbjj
 萳	tjbl		tjb'l
-𩊟	tjblb
 𩍫	tjble
 靻	tjbm	2
 萓	tjbm	1
@@ -91738,6 +91753,7 @@ encoder:
 𩌚	tjkrb
 𩊏	tjksr
 𦲐	tjlb
+𩊟	tjlbb
 鞅	tjlbk
 𧅀	tjlc
 𧀵	tjld
@@ -92062,12 +92078,13 @@ encoder:
 𩍰	tjtgt
 鞴	tjthb
 𩋐	tjthe
+𬰧	tjtho
 𩎁	tjths
 𫊘	tjtib
 韉	tjtif	1
 𩎐	tjtif
-𱁻	tjtih
 䪇	tjtii
+𱁻	tjtim
 𩌂	tjtir
 𢌽	tjtj
 鞯	tjtkd
@@ -92182,7 +92199,6 @@ encoder:
 韃	tjygq
 䩼	tjyhj
 𱁶	tjyhj
-𬰧	tjyho
 𩌝	tjyhr
 𩋑	tjyid	1
 𣟦	tjyid
@@ -92625,6 +92641,7 @@ encoder:
 𠙯	tlpn	1
 𠙨	tlpn
 𤓨	tlps
+𬞆	tlpu
 嬊	tlpv	1
 𡤈	tlpv
 鷰	tlpz	1
@@ -92654,7 +92671,6 @@ encoder:
 𲼒	tlsr
 𦾭	tlss	2
 𦑒	tlss	1
-𬞆	tlsu
 𲼣	tlsv
 𦽌	tlsw
 𬞕	tlsw
@@ -93111,6 +93127,7 @@ encoder:
 𲽢	tmxx
 芐	tmy
 𤯆	tmymr
+𬯷	tmypg
 𳑨	tmyx
 𭺯	tmyzn
 𩑪	tmz
@@ -93470,12 +93487,10 @@ encoder:
 𦬼	tof
 𬷹	tofhz
 莶	tofm
-𰲑	tofol
 𧄫	toft
 萑	tog	3
 茌	tog	2
 雈	tog	1
-龿	tog
 𫇲	tog
 𧂤	toga	1
 𦾔	toga
@@ -93488,6 +93503,7 @@ encoder:
 𦼂	togg
 𬞄	togg
 𱾻	togg
+龿	togg
 𦱎	togi
 𱚡	togi
 𣁙	togk
@@ -93656,6 +93672,7 @@ encoder:
 𱽘	toom
 𧁴	toon	1
 𦸄	toon
+𰃬	toon
 蘝	tooo
 莋	toos	1
 䔢	toos
@@ -93951,6 +93968,7 @@ encoder:
 𲹌	tqeii
 萚	tqeq
 𦰂	tqf
+𤈩	tqf
 𰱬	tqfb
 𲹆	tqfb
 𰭚	tqfdv
@@ -94098,6 +94116,7 @@ encoder:
 𠞊	tqmln
 𦍘	tqmmu
 𦎄	tqmnp
+𬺎	tqmo
 𧪰	tqmr
 𦍞	tqmrm
 𦏤	tqmrr
@@ -94107,7 +94126,6 @@ encoder:
 𦏅	tqmto
 齹	tqmu	1
 𦴀	tqmu
-𬺎	tqmu
 䍼	tqmua
 𦍭	tqmun
 𫈒	tqmv
@@ -94446,8 +94464,8 @@ encoder:
 𮒄	trxl
 蕗	trxr	1
 𬞐	trxr
+𧃐	trxr
 𬞞	trxu
-𧃐	trxy
 𬟐	trxz
 𲼃	tryj
 𬜰	tryk
@@ -95011,7 +95029,6 @@ encoder:
 𩠱	tuyhr
 𱄋	tuyj
 𮩠	tuyk
-𦤖	tuyoj
 𩠚	tuyvo
 茲	tv	4
 兹	tv	3
@@ -95039,6 +95056,7 @@ encoder:
 𮎢	tve
 𬐾	tveot
 𦵚	tvep
+𭵝	tvf
 𧄕	tvfa	1
 𦻖	tvfa
 𧃴	tvfa
@@ -95140,7 +95158,6 @@ encoder:
 𱃮	tvijk
 𦮐	tvik
 𦺬	tvik
-𤯉	tvikh
 𦭙	tvil
 𦰯	tvir
 苭	tvis	1
@@ -95168,6 +95185,7 @@ encoder:
 𦭺	tvkj
 𩑿	tvkmz
 𦯏	tvks
+𤯉	tvkuh
 㽎	tvlbu
 𦭩	tvlm
 𮌅	tvlq
@@ -95364,6 +95382,7 @@ encoder:
 𫉜	twjc
 𢻅	twje
 𠢽	twjks
+𰗁	twjm
 𨣡	twjoa
 䓢	twjr
 𰗁	twjv
@@ -95555,7 +95574,6 @@ encoder:
 𬞯	txpk
 𦒟	txss
 𦱉	txu
-𮰏	txu
 夔	txue	3
 䕫	txue	2
 𧃰	txue	1
@@ -97205,6 +97223,7 @@ encoder:
 𡹯	unew
 𡿠	unfq	1
 𡾮	unfq
+𭗴	unfq
 𡸆	ungu
 屷	unh	1
 㞧	unh
@@ -97232,7 +97251,6 @@ encoder:
 𱜀	unis
 𡶟	uniu
 𭗐	unjk
-𭗴	unkq
 邖	unl
 𱛐	unl
 𲞖	unlc
@@ -97725,8 +97743,8 @@ encoder:
 𡾞	utgs
 𭗡	utgt
 巕	uthd	1
-𡾲	uthj	1
 𡻹	uthj
+𡾲	uthl	1
 凱	uthn
 𣪱	uthne
 颽	uthni		uthn'i
@@ -98175,6 +98193,7 @@ encoder:
 𡹧	uyfe
 㠇	uyfu
 𭖒	uyg
+𭗤	uygv
 嵃	uyhh
 𡸝	uyhj
 𱜉	uyhj
@@ -98398,7 +98417,6 @@ encoder:
 𡚭	vc
 𫰾	vc
 𢇃	vcc
-𠦺	vcfq
 𱡮	vchml
 妐	vci
 𡟸	vcis
@@ -98411,7 +98429,6 @@ encoder:
 𡠶	vcpi
 𡠶	vcpm
 𫱳	vcpm
-𮚓	vcrme
 娧	vcru
 妢	vcsh
 𭒄	vcsp
@@ -98815,6 +98832,7 @@ encoder:
 𬗵	vfglk
 䌧	vfgni
 𰫳	vfgor
+𦅲	vfgou	1
 繬	vfgow
 綕	vfgp
 𲷸	vfgpm
@@ -98839,6 +98857,7 @@ encoder:
 𦆘	vfhau	1
 𦀸	vfhau
 𥾔	vfhb
+𬘈	vfhbd
 𫄘	vfhbe
 𥿢	vfhbi
 𰫬	vfhbn
@@ -98930,7 +98949,6 @@ encoder:
 𦄚	vfhoo
 𦂻	vfhoq
 綹	vfhor	1
-𦅲	vfhou	1
 𦅑	vfhou
 𱺆	vfhpa
 𬗉	vfhpl
@@ -98947,7 +98965,6 @@ encoder:
 𭯮	vfhqu
 䋆	vfhs
 編	vfhsb
-𬘈	vfhsd
 𨊟	vfhsh
 繳	vfhsk	2
 綟	vfhsk	1
@@ -98978,7 +98995,6 @@ encoder:
 𦃍	vfhwt
 𦃇	vfhyn
 綹	vfhyr	2
-𦅼	vfhyr	1
 𦃇	vfhyu
 鸞	vfhz	1
 鷥	vfhz
@@ -99405,6 +99421,7 @@ encoder:
 絶	vfnau
 𦂯	vfnay
 𦇹	vfnbf
+𫃴	vfnbk
 繲	vfnbq
 孿	vfnd	1
 𥾌	vfnd
@@ -99467,6 +99484,7 @@ encoder:
 縃	vfnyb
 𦄦	vfnyi
 𥿇	vfnyo
+𦅼	vfnyr	1
 紓	vfnz
 繘	vfnzb
 䋴	vfnzd
@@ -99618,7 +99636,6 @@ encoder:
 姅	vfq	1
 𥾹	vfq
 緒	vfqa
-𫃴	vfqbk
 𫃸	vfqbv
 䋘	vfqd
 𦄜	vfqhf
@@ -99899,7 +99916,7 @@ encoder:
 𦀼	vfuob
 𲸑	vfuob
 繀	vfuog
-𬘆	vfuqq
+𬘆	vfuqb
 絀	vfuu
 𦃒	vfuuf
 𲸊	vfuuk
@@ -100434,7 +100451,6 @@ encoder:
 𫰣	vifu
 墏	vig	1
 㛇	vig
-𰊈	vig
 𧽩	vigyo
 𧗇	vihbt
 𱽁	vihby
@@ -100812,7 +100828,6 @@ encoder:
 𫱷	vlx
 婣	vlxl
 𧬰	vlymr
-𬋿	vlyni
 𲛰	vlyp
 𬟲	vlypn
 𬟲	vlypu
@@ -101243,11 +101258,11 @@ encoder:
 𰬜	vmnau
 𧢼	vmnbg
 𰬽	vmnbq
+𧢼	vmnbq
 𰬨	vmndt
 𬘩	vmneg
 𫄧	vmnex
 纽	vmng
-𧢼	vmngq
 级	vmnhe
 𫄮	vmnht
 𡛃	vmni
@@ -101529,6 +101544,7 @@ encoder:
 缱	vmylr
 𪺞	vmymr
 𤖈	vmync
+𬋿	vmyni
 𰠘	vmyod
 𮉬	vmyoj
 缟	vmyrb	2
@@ -101685,6 +101701,7 @@ encoder:
 婎	vog	1
 孇	voge	1
 嫶	vogf
+𪦣	vohb
 姙	vohg	1
 𡛧	vohh
 𫰙	vohj
@@ -102856,6 +102873,7 @@ encoder:
 㘤	well	1
 𡈛	well
 𠜟	weln
+𭍟	wem
 𬱩	wembo
 𦊻	wend
 𭍰	weog
@@ -103091,7 +103109,7 @@ encoder:
 𪑍	wfshn
 𪑱	wfsmg
 𤓅	wfsmn
-𪑣	wfsmu
+𪑣	wfsmn
 𦑲	wfss
 𪑩	wfstc
 𪑰	wfstt
@@ -103242,6 +103260,7 @@ encoder:
 畖	whio
 𲰻	whio
 𤰞	whj
+𪽜	whje
 畽	whjg	1
 𡈈	whjg
 𲱂	whjm
@@ -103353,7 +103372,6 @@ encoder:
 𫭆	wjd
 𮴾	wjd
 𥀕	wjdhe
-𣺇	wjdt
 𢆦	wjdw
 𭻁	wje
 毋	wjh
@@ -103399,12 +103417,12 @@ encoder:
 𪽓	wkl
 𰉑	wkl
 𡇊	wklb
+𫭇	wkld
 𠛭	wkln
 㽢	wklu
 㽢	wklv
 畸	wkmr
 𪽇	wkn
-𫭇	wknd
 欭	wkno
 㽠	wkoo
 恩	wkp	1
@@ -103416,7 +103434,6 @@ encoder:
 男	wks	1
 㘞	wks
 㽖	wks
-𪟦	wksog
 𳌅	wksqf
 𤱷	wkss
 𫥨	wkuu
@@ -103752,12 +103769,12 @@ encoder:
 羇	wltjr
 𮊡	wltjz
 𦌖	wltke
-𰭌	wltl
 𦋡	wltmd
 𱺵	wltn
 𨝾	wltnl
 𦍀	wltog
 𮒅	wltpd
+𰭌	wltq
 𮊐	wltqu
 𦋿	wltwa
 𦌚	wltwk
@@ -103874,7 +103891,6 @@ encoder:
 𣂽	wmhml
 氎	wmhqu	1
 㲲	wmhqu
-𡆶	wmhu
 𢧷	wmi
 𡇓	wmig
 𭍷	wmirm
@@ -103886,6 +103902,7 @@ encoder:
 𤴍	wmjmn
 𰢹	wmkj
 𤲖	wmkp
+𡆶	wmku
 畀	wml	1
 𱡜	wmlok
 𫕾	wmlsy
@@ -104120,7 +104137,6 @@ encoder:
 𭻵	wrrm
 𡈨	wrrr
 𡈆	wrrs
-𪽜	wrse
 𭍪	wrsj
 𠠩	wrtbn
 𡆳	wru
@@ -104171,6 +104187,7 @@ encoder:
 𲱈	wsmwv
 𠨃	wsniy
 𰙌	wsno
+𪟦	wsogg
 𤱘	wson
 㤙	wsp
 𲰼	wspd
@@ -105313,7 +105330,6 @@ encoder:
 𪗽	xumjr
 𪘾	xumjx
 𪗛	xumkj
-𮯈	xumlo
 𰄗	xumlp
 𪗞	xumml
 𳑮	xummn
@@ -105353,6 +105369,7 @@ encoder:
 𬹼	xuoll
 𠠚	xuoln
 𲒬	xuoln
+𮯈	xuolo
 𪗟	xuomn
 𩖁	xuomz
 齕	xuon	1
@@ -105740,7 +105757,7 @@ encoder:
 𤑠	xxff
 𬆇	xxhk
 𰕤	xxhml
-𰙯	xxih
+𰙯	xxiu
 𠜶	xxln
 𢤒	xxlp
 𦦫	xxmc
@@ -105842,7 +105859,6 @@ encoder:
 𤬥	yahiv
 𲅠	yahl
 𩐙	yahml
-𰕠	yahml
 𮸳	yahne
 𩐸	yahqy
 𫐹	yahu
@@ -106087,6 +106103,7 @@ encoder:
 𩫬	ybhul
 𩫬	ybhut
 𠨁	ybhv
+𮫧	ybhwi
 𩫝	ybhwj
 𱊕	ybhym
 𪁚	ybhz
@@ -106319,7 +106336,6 @@ encoder:
 𦄠	ybvif	1
 𥿿	ybvif
 𲵄	ybvvd
-𮫧	ybwhi
 𲠷	ybwp
 𩫜	ybwt
 𳌡	ybxht
@@ -106612,6 +106628,7 @@ encoder:
 𠡡	yeks
 𠡹	yeks
 𢃝	yelb
+𢂺	yelb
 𧊯	yeli
 𨖳	yell
 韰	yelsm
@@ -106783,7 +106800,6 @@ encoder:
 𥗱	ygmr
 𮀒	ygmr
 㼿	ygmun
-𫅏	ygmx
 𩒊	ygmz
 𲏺	ygn
 𭩔	ygndt
@@ -107222,8 +107238,8 @@ encoder:
 𳄦	yitu
 𨒋	yiu
 𪁇	yiuhz
-𠡤	yiukd	1
-𠡜	yiukd
+𠡤	yiuks	1
+𠡜	yiuks
 𩒘	yiumz
 𤣧	yiuoy
 𦁋	yivif
@@ -108028,6 +108044,7 @@ encoder:
 𠦋	ymhj
 𮞆	ymhl
 𠧣	ymhml
+𰕠	ymhml
 𨘶	ymhp
 氈	ymhqu	2
 𪖸	ymhul
@@ -108403,6 +108420,7 @@ encoder:
 𲾄	ynonr
 𨕗	ynoo
 𬆖	ynoos
+𰐡	ynopc
 𧇎	ynor	2
 𣨄	ynor	1
 𠆋	ynor
@@ -108558,7 +108576,6 @@ encoder:
 𨔓	yokr
 𳑹	yol
 𢄲	yolb	1
-𢂺	yolb
 𢄘	yolb
 𨽷	yole
 䗠	yoli
@@ -108631,7 +108648,6 @@ encoder:
 𦐤	yoss
 𨖴	yotf
 𧈎	yotjh
-㐪	you
 嬜	yov
 𳋏	yovk
 𳋏	yovq
@@ -108785,7 +108801,6 @@ encoder:
 𫊣	ypnwf
 𳑶	ypnwf
 𳑴	ypob
-𰐡	ypobc
 雐	ypog
 𪆺	ypohz
 䖍	ypok
@@ -110634,7 +110649,6 @@ encoder:
 𣄘	ysobb
 𪯽	ysobe
 㫎	ysobj
-攼	ysobm
 𣄇	ysobt
 𬀖	ysobx
 旃	ysoby
@@ -110840,7 +110854,6 @@ encoder:
 𲝪	ysu
 選	ysuc
 𭥈	ysumj
-𭚃	ysva
 𮮺	ysvb
 𲤇	yswlc
 𣄗	yswtc
@@ -110890,7 +110903,6 @@ encoder:
 𪟠	ytaks
 𫦊	ytaln
 𲵧	ytam
-𮄰	ytamg
 𩐳	ytamz
 歆	ytano
 𢾚	ytaok
@@ -111072,9 +111084,9 @@ encoder:
 竚	ytjmn
 𲵬	ytjmo
 𧈚	ytjmt
+𥃓	ytjmt
 𩕆	ytjmz
 鄣	ytjnl
-𥃓	ytjnt
 𭤊	ytjok
 𬩑	ytjp
 𥩭	ytjr	1
@@ -111226,6 +111238,7 @@ encoder:
 剖	ytrln
 𥪬	ytrme	1
 𥪋	ytrme
+𮄰	ytrmg
 䫓	ytrmz
 部	ytrnl
 㰴	ytrno	1
@@ -111337,6 +111350,7 @@ encoder:
 𫁪	ytytt
 𣯞	ytytu
 𮄹	ytytu
+𥩚	ytyvi
 𥩲	ytyvo
 𥩚	ytyvv
 𮟑	ytzg
@@ -111399,7 +111413,6 @@ encoder:
 𫡺	yug
 𱘁	yug
 𧈙	yugni
-𭗤	yugv
 𧆽	yuha
 䆃	yuhd
 𧇯	yuhdd
@@ -111432,6 +111445,7 @@ encoder:
 𰲞	yuiz
 𨔲	yujb
 䖛	yujbf
+𠒩	yujbm
 𧆻	yujr
 𲐒	yujru
 𧈑	yujue
@@ -111477,6 +111491,7 @@ encoder:
 𧆰	yund
 𱿐	yunhe
 䖋	yuo
+㐪	yuo
 𥪞	yuob
 𰻏	yuob
 𩀻	yuog
@@ -111526,6 +111541,7 @@ encoder:
 𧈋	yutni
 𧇞	yutqu
 𥅶	yutt
+𧰖	yutwt
 𪞽	yutwv
 𧇫	yutz
 𨒽	yuu	1
@@ -111554,6 +111570,7 @@ encoder:
 𨓂	yuym
 𧫘	yuymu
 虤	yuypu	1
+𠒨	yuyrf
 競	yuytu	5
 竸	yuytu	3
 𰩫	yuytu
@@ -111590,7 +111607,6 @@ encoder:
 𰁟	yvehr
 𲐑	yverb
 𭴆	yvf
-𭵝	yvf
 𬽠	yvfe
 𨖾	yvff
 𡓩	yvfg
